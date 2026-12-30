@@ -1,0 +1,2 @@
+.minimap { position: fixed; right: 18px; bottom: 64px; width: 200px; height: 200px; border-radius: 50%; box-shadow: 0 4px 18px rgba(0,0,0,.45); pointer-events: none; z-index: 9; }
+.touch-ui .minimap { right: auto; bottom: auto; left: 14px; top: 84px; width: 140px; height: 140px; }

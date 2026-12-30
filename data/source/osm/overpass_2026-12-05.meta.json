@@ -1,0 +1,10 @@
+{
+  "file": "overpass_2026-12-05.json",
+  "acquiredAt": "2026-12-05T03:20:00+05:30",
+  "endpoint": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+  "bbox": [12.952, 77.626, 12.987, 77.652],
+  "query": "way[highway], way[building], node/way[amenity], node[shop], way[leisure=park], node[natural=tree], way[railway] in bbox; recurse down",
+  "license": "ODbL 1.0 — © OpenStreetMap contributors",
+  "sha256": "8196363dce2dd59a97802d6963997c69d4b2f44af45b9cfac5f999d5d21e5c0e",
+  "immutable": true
+}

@@ -1,0 +1,10 @@
+zone_id,status,percent_complete,last_updated,notes
+domlur_flyover,not_started,0,,
+airport_road_approach,not_started,0,,No geometry yet
+hundred_feet_road_south,not_started,0,,Draft zone (see docs/scope/README.md)
+hundred_feet_road_central,not_started,0,,Draft zone (see docs/scope/README.md)
+hundred_feet_road_north,not_started,0,,Draft zone (see docs/scope/README.md)
+eighty_feet_road_south,not_started,0,,No geometry yet
+eighty_feet_road_central,not_started,0,,No geometry yet
+eighty_feet_road_north,not_started,0,,No geometry yet
+cmh_metro_context,not_started,0,,Draft zone (see docs/scope/README.md)

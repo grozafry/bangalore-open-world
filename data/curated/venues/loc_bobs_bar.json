@@ -1,0 +1,6087 @@
+{
+ "schemaVersion": 1,
+ "id": "venue_bobs_bar",
+ "locationId": "loc_bobs_bar",
+ "buildingId": "bld_w352617403",
+ "storefrontId": "sf_bobs_bar_placeholder",
+ "publicName": "Bob's Bar",
+ "interiorStatus": "in_production",
+ "fidelityTier": "P",
+ "publicOpeningState": "always_available_in_simulation",
+ "provisionalNotice": "PROVISIONAL INTERIOR: look from public photos; table plan, sizes and stair position are a placeholder guess",
+ "verification": {
+  "status": "unverified",
+  "confidence": 0.35,
+  "notes": "Look rebuilt from public photos used only as a visual guide (no pixels copied): dark-wood panelled bar counter with a warm LED lip and marble top, panelled back bar with lit bottle shelves, white walls and ceiling, white dome pendants and ceiling/wall fans, white tiles with black diamond insets and a pebble-mosaic patch, marble-top tables with folding bistro and cane chairs and yellow table-number stands; open-air terrace under the banyan with marble tables, round wooden stools, iron railings, globe lamps and a covered section with a crenellated white awning and a line-drawing mural wall. Placeholder guesses: table count and positions, room sizes, stair position, staff area behind the bar."
+ },
+ "sources": [
+  {
+   "kind": "manual_estimate",
+   "sourceId": "https://www.timeout.com/bengaluru/bars-and-pubs/bobs-bar",
+   "capturedAt": "2026-12-05"
+  },
+  {
+   "kind": "manual_estimate",
+   "sourceId": "https://www.deccanchronicle.com/lifestyle/food-and-recipes/161118/raising-the-bar-for-bob.html",
+   "capturedAt": "2026-12-05"
+  },
+  {
+   "kind": "manual_estimate",
+   "sourceId": "https://yappe.in/karnataka/bengaluru/bob-s-bar/117232",
+   "capturedAt": "2026-12-05"
+  },
+  {
+   "kind": "manual_estimate",
+   "sourceId": "https://www.district.in/dining/bangalore/bobs-bar-1-indiranagar-bangalore",
+   "capturedAt": "2026-12-05"
+  },
+  {
+   "kind": "manual_estimate",
+   "sourceId": "https://magicpin.in/Bangalore/Indiranagar/Restaurant/Bobs-bar/store/19307c",
+   "capturedAt": "2026-12-05"
+  },
+  {
+   "kind": "manual_estimate",
+   "sourceId": "https://www.swiggy.com/restaurants/1000022/dineout",
+   "capturedAt": "2026-12-05"
+  },
+  {
+   "kind": "manual_estimate",
+   "sourceId": "https://wanderlog.com/place/details/734501",
+   "capturedAt": "2026-12-05"
+  },
+  {
+   "kind": "osm",
+   "sourceId": "way/352617403",
+   "license": "ODbL"
+  }
+ ],
+ "revision": "p-0003",
+ "anchor": {
+  "x": 243.18,
+  "z": 260.2
+ },
+ "frame": {
+  "origin": "footprint_centroid",
+  "alignTo": "frontage_edge",
+  "frontageRoad": "100 Feet Road"
+ },
+ "openings": [
+  {
+   "id": "op_f0_door",
+   "edge": "front",
+   "floor": "f0",
+   "kind": "door",
+   "along": 2.5,
+   "width": 1.6,
+   "sill": 0,
+   "head": 2.3
+  },
+  {
+   "id": "op_f0_w1",
+   "edge": "front",
+   "floor": "f0",
+   "kind": "window",
+   "along": -4.6,
+   "width": 3.6,
+   "sill": 0.6,
+   "head": 2.8
+  },
+  {
+   "id": "op_f0_w2",
+   "edge": "front",
+   "floor": "f0",
+   "kind": "window",
+   "along": -0.6,
+   "width": 3.0,
+   "sill": 0.6,
+   "head": 2.8
+  },
+  {
+   "id": "op_f0_w3",
+   "edge": "front",
+   "floor": "f0",
+   "kind": "window",
+   "along": 5.8,
+   "width": 3.6,
+   "sill": 0.6,
+   "head": 2.8
+  }
+ ],
+ "portals": [
+  {
+   "id": "portal_front",
+   "kind": "entrance",
+   "openingId": "op_f0_door",
+   "floor": "f0",
+   "label": "Enter Bob's Bar",
+   "exitLabel": "Exit to 100 Feet Road",
+   "outside": [
+    2.5,
+    11.7
+   ],
+   "inside": [
+    2.5,
+    8.7
+   ],
+   "width": 1.6
+  }
+ ],
+ "floors": [
+  {
+   "id": "f0",
+   "label": "Ground floor",
+   "level": 0,
+   "elevation": 0.0,
+   "height": 3.6,
+   "openAir": false,
+   "walkable": [
+    [
+     [
+      -8.2,
+      -4.4
+     ],
+     [
+      8.2,
+      -4.4
+     ],
+     [
+      8.2,
+      9.75
+     ],
+     [
+      -8.2,
+      9.75
+     ]
+    ]
+   ],
+   "safePoint": [
+    2.5,
+    8.0
+   ],
+   "surface": {
+    "floor": "#e9e7e1",
+    "wall": "#efede7",
+    "ceiling": "#f3f2ee",
+    "floorPattern": "octagon_dot"
+   },
+   "walls": [
+    {
+     "id": "w_f0_staff_end",
+     "a": [
+      5.0,
+      -4.8
+     ],
+     "b": [
+      8.2,
+      -4.8
+     ],
+     "thickness": 0.2,
+     "height": 3.6,
+     "kind": "door_closed",
+     "doorAt": 6.7,
+     "doorWidth": 0.9,
+     "label": "Staff only (closed)"
+    },
+    {
+     "id": "w_f0_staff_left",
+     "a": [
+      -8.2,
+      -4.8
+     ],
+     "b": [
+      -7.4,
+      -4.8
+     ],
+     "thickness": 0.2,
+     "height": 3.6,
+     "kind": "solid"
+    },
+    {
+     "id": "w_f0_backwall",
+     "a": [
+      -8.2,
+      -6.5
+     ],
+     "b": [
+      5.0,
+      -6.5
+     ],
+     "thickness": 0.2,
+     "height": 3.6,
+     "kind": "solid"
+    }
+   ]
+  },
+  {
+   "id": "f1",
+   "label": "First floor",
+   "level": 1,
+   "elevation": 3.6,
+   "openAir": true,
+   "height": 1.1,
+   "edge": "railing",
+   "walkable": [
+    [
+     [
+      -8.2,
+      -9.75
+     ],
+     [
+      8.2,
+      -9.75
+     ],
+     [
+      8.2,
+      9.75
+     ],
+     [
+      -8.2,
+      9.75
+     ]
+    ]
+   ],
+   "safePoint": [
+    1.9,
+    -3.3
+   ],
+   "surface": {
+    "floor": "#8b7b69",
+    "wall": "#efede7",
+    "ceiling": "#f3f2ee"
+   },
+   "walls": [
+    {
+     "id": "w_f1_mural",
+     "a": [
+      -8.2,
+      -9.55
+     ],
+     "b": [
+      8.2,
+      -9.55
+     ],
+     "thickness": 0.2,
+     "height": 3.4,
+     "kind": "solid"
+    }
+   ]
+  }
+ ],
+ "connectors": [
+  {
+   "id": "st_f0_f1",
+   "kind": "stairs",
+   "fromFloor": "f0",
+   "toFloor": "f1",
+   "bottom": [
+    -7.35,
+    8.4
+   ],
+   "top": [
+    -7.35,
+    2.4
+   ],
+   "width": 1.3,
+   "steps": 20,
+   "publicAccess": true,
+   "traversal": "walk"
+  }
+ ],
+ "zones": [
+  {
+   "id": "z_f0_entry",
+   "floor": "f0",
+   "kind": "entry",
+   "name": "Entry",
+   "polygon": [
+    [
+     0.8,
+     7.8
+    ],
+    [
+     4.2,
+     7.8
+    ],
+    [
+     4.2,
+     9.75
+    ],
+    [
+     0.8,
+     9.75
+    ]
+   ],
+   "audioZoneId": "a_f0",
+   "lightGroupIds": [
+    "lg_f0"
+   ],
+   "missionAnchorIds": []
+  },
+  {
+   "id": "z_f0_bar",
+   "floor": "f0",
+   "kind": "bar",
+   "name": "Bar counter",
+   "polygon": [
+    [
+     -8.2,
+     -4.4
+    ],
+    [
+     5.0,
+     -4.4
+    ],
+    [
+     5.0,
+     -2.4
+    ],
+    [
+     -8.2,
+     -2.4
+    ]
+   ],
+   "audioZoneId": "a_f0",
+   "lightGroupIds": [
+    "lg_f0"
+   ],
+   "missionAnchorIds": [
+    "ma_f0_bar"
+   ]
+  },
+  {
+   "id": "z_f0_hall",
+   "floor": "f0",
+   "kind": "seating",
+   "name": "Bar room",
+   "polygon": [
+    [
+     -8.2,
+     -2.4
+    ],
+    [
+     8.2,
+     -2.4
+    ],
+    [
+     8.2,
+     9.75
+    ],
+    [
+     -8.2,
+     9.75
+    ]
+   ],
+   "audioZoneId": "a_f0",
+   "lightGroupIds": [
+    "lg_f0"
+   ],
+   "missionAnchorIds": []
+  },
+  {
+   "id": "z_f0_stair",
+   "floor": "f0",
+   "kind": "circulation",
+   "name": "Stairs to the terrace",
+   "polygon": [
+    [
+     -8.2,
+     2.0
+    ],
+    [
+     -6.6,
+     2.0
+    ],
+    [
+     -6.6,
+     9.75
+    ],
+    [
+     -8.2,
+     9.75
+    ]
+   ],
+   "audioZoneId": "a_f0",
+   "lightGroupIds": [
+    "lg_f0"
+   ],
+   "missionAnchorIds": []
+  },
+  {
+   "id": "z_f0_staff",
+   "floor": "f0",
+   "kind": "restricted_boundary",
+   "name": "Staff only (not modelled)",
+   "polygon": [
+    [
+     -8.2,
+     -9.75
+    ],
+    [
+     8.2,
+     -9.75
+    ],
+    [
+     8.2,
+     -4.8
+    ],
+    [
+     -8.2,
+     -4.8
+    ]
+   ],
+   "audioZoneId": "a_f0",
+   "lightGroupIds": [
+    "lg_f0"
+   ],
+   "missionAnchorIds": []
+  },
+  {
+   "id": "z_f1_covered",
+   "floor": "f1",
+   "kind": "seating",
+   "name": "Covered terrace",
+   "polygon": [
+    [
+     -8.2,
+     -9.75
+    ],
+    [
+     8.2,
+     -9.75
+    ],
+    [
+     8.2,
+     -4.4
+    ],
+    [
+     -8.2,
+     -4.4
+    ]
+   ],
+   "audioZoneId": "a_f1",
+   "lightGroupIds": [
+    "lg_f1"
+   ],
+   "missionAnchorIds": []
+  },
+  {
+   "id": "z_f1_balcony",
+   "floor": "f1",
+   "kind": "balcony",
+   "name": "Terrace edge over 100 Feet Road",
+   "polygon": [
+    [
+     -8.2,
+     7.8
+    ],
+    [
+     8.2,
+     7.8
+    ],
+    [
+     8.2,
+     9.75
+    ],
+    [
+     -8.2,
+     9.75
+    ]
+   ],
+   "audioZoneId": "a_f1",
+   "lightGroupIds": [
+    "lg_f1"
+   ],
+   "missionAnchorIds": [
+    "ma_f1_lookout"
+   ]
+  },
+  {
+   "id": "z_f1_terrace",
+   "floor": "f1",
+   "kind": "balcony",
+   "name": "Open-air terrace under the banyan",
+   "polygon": [
+    [
+     -8.2,
+     -4.4
+    ],
+    [
+     8.2,
+     -4.4
+    ],
+    [
+     8.2,
+     9.75
+    ],
+    [
+     -8.2,
+     9.75
+    ]
+   ],
+   "audioZoneId": "a_f1",
+   "lightGroupIds": [
+    "lg_f1"
+   ],
+   "missionAnchorIds": [
+    "ma_f1_table"
+   ]
+  }
+ ],
+ "seats": [
+  {
+   "id": "seat_f0_bar_01",
+   "floor": "f0",
+   "zone": "z_f0_bar",
+   "type": "bar_stool",
+   "family": "bar_stool",
+   "position": [
+    1.6,
+    -3.75
+   ],
+   "heading": 0.0,
+   "height": 0.65,
+   "approach": [
+    [
+     1.6,
+     -2.8
+    ],
+    [
+     1.6,
+     -2.4
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_bar_02",
+   "floor": "f0",
+   "zone": "z_f0_bar",
+   "type": "bar_stool",
+   "family": "bar_stool",
+   "position": [
+    0.0,
+    -3.75
+   ],
+   "heading": 0.0,
+   "height": 0.65,
+   "approach": [
+    [
+     0.0,
+     -2.8
+    ],
+    [
+     0.0,
+     -2.4
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_03"
+  },
+  {
+   "id": "seat_f0_bar_03",
+   "floor": "f0",
+   "zone": "z_f0_bar",
+   "type": "bar_stool",
+   "family": "bar_stool",
+   "position": [
+    -1.6,
+    -3.75
+   ],
+   "heading": 0.0,
+   "height": 0.65,
+   "approach": [
+    [
+     -1.6,
+     -2.8
+    ],
+    [
+     -1.6,
+     -2.4
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_bar_04",
+   "floor": "f0",
+   "zone": "z_f0_bar",
+   "type": "bar_stool",
+   "family": "bar_stool",
+   "position": [
+    -3.2,
+    -3.75
+   ],
+   "heading": 0.0,
+   "height": 0.65,
+   "approach": [
+    [
+     -3.2,
+     -2.8
+    ],
+    [
+     -3.2,
+     -2.4
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_01"
+  },
+  {
+   "id": "seat_f0_bar_05",
+   "floor": "f0",
+   "zone": "z_f0_bar",
+   "type": "bar_stool",
+   "family": "bar_stool",
+   "position": [
+    -4.8,
+    -3.75
+   ],
+   "heading": 0.0,
+   "height": 0.65,
+   "approach": [
+    [
+     -4.8,
+     -2.8
+    ],
+    [
+     -4.8,
+     -2.4
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_02"
+  },
+  {
+   "id": "seat_f0_t11_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -5.6,
+    -0.52
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -5.6,
+     -1.24
+    ],
+    [
+     -4.7,
+     -1.24
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t11_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -5.6,
+    0.72
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -5.6,
+     1.44
+    ],
+    [
+     -4.7,
+     1.44
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t12_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -3.0,
+    -0.52
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -3.0,
+     -1.24
+    ],
+    [
+     -2.1,
+     -1.24
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_04"
+  },
+  {
+   "id": "seat_f0_t12_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -3.0,
+    0.72
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -3.0,
+     1.44
+    ],
+    [
+     -2.1,
+     1.44
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_05"
+  },
+  {
+   "id": "seat_f0_t12_e",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -2.38,
+    0.1
+   ],
+   "heading": 1.571,
+   "height": 0.45,
+   "approach": [
+    [
+     -1.66,
+     0.1
+    ],
+    [
+     -1.66,
+     1.0
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t12_w",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -3.62,
+    0.1
+   ],
+   "heading": -1.571,
+   "height": 0.45,
+   "approach": [
+    [
+     -4.34,
+     0.1
+    ],
+    [
+     -4.34,
+     1.0
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t13_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -0.4,
+    -0.52
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -0.4,
+     -1.24
+    ],
+    [
+     0.5,
+     -1.24
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t13_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -0.4,
+    0.72
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -0.4,
+     1.44
+    ],
+    [
+     0.5,
+     1.44
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t14_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    5.0,
+    -0.52
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     5.0,
+     -1.24
+    ],
+    [
+     5.9,
+     -1.24
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t14_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    5.0,
+    0.72
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     5.0,
+     1.44
+    ],
+    [
+     5.9,
+     1.44
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t14_e",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    5.62,
+    0.1
+   ],
+   "heading": 1.571,
+   "height": 0.45,
+   "approach": [
+    [
+     6.34,
+     0.1
+    ],
+    [
+     6.34,
+     1.0
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_07"
+  },
+  {
+   "id": "seat_f0_t14_w",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    4.38,
+    0.1
+   ],
+   "heading": -1.571,
+   "height": 0.45,
+   "approach": [
+    [
+     3.66,
+     0.1
+    ],
+    [
+     3.66,
+     1.0
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_06"
+  },
+  {
+   "id": "seat_f0_t15_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    7.3,
+    -0.52
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     7.3,
+     -1.24
+    ],
+    [
+     6.4,
+     -1.24
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t15_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    7.3,
+    0.72
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     7.3,
+     1.44
+    ],
+    [
+     6.4,
+     1.44
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t21_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -5.6,
+    2.08
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -5.6,
+     1.36
+    ],
+    [
+     -4.7,
+     1.36
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_08"
+  },
+  {
+   "id": "seat_f0_t21_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -5.6,
+    3.32
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -5.6,
+     4.04
+    ],
+    [
+     -4.7,
+     4.04
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t22_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -3.0,
+    2.08
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -3.0,
+     1.36
+    ],
+    [
+     -2.1,
+     1.36
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t22_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -3.0,
+    3.32
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -3.0,
+     4.04
+    ],
+    [
+     -2.1,
+     4.04
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t23_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -0.4,
+    2.08
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -0.4,
+     1.36
+    ],
+    [
+     0.5,
+     1.36
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t23_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -0.4,
+    3.32
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -0.4,
+     4.04
+    ],
+    [
+     0.5,
+     4.04
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_09"
+  },
+  {
+   "id": "seat_f0_t24_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    5.0,
+    2.08
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     5.0,
+     1.36
+    ],
+    [
+     5.9,
+     1.36
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t24_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    5.0,
+    3.32
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     5.0,
+     4.04
+    ],
+    [
+     5.9,
+     4.04
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t25_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    7.3,
+    2.08
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     7.3,
+     1.36
+    ],
+    [
+     6.4,
+     1.36
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t25_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    7.3,
+    3.32
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     7.3,
+     4.04
+    ],
+    [
+     6.4,
+     4.04
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t31_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    -5.6,
+    4.68
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -5.6,
+     3.96
+    ],
+    [
+     -4.7,
+     3.96
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t31_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    -5.6,
+    5.92
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -5.6,
+     6.64
+    ],
+    [
+     -4.7,
+     6.64
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t32_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    -3.0,
+    4.68
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -3.0,
+     3.96
+    ],
+    [
+     -2.1,
+     3.96
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t32_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    -3.0,
+    5.92
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -3.0,
+     6.64
+    ],
+    [
+     -2.1,
+     6.64
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t32_e",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    -2.38,
+    5.3
+   ],
+   "heading": 1.571,
+   "height": 0.45,
+   "approach": [
+    [
+     -1.66,
+     5.3
+    ],
+    [
+     -1.66,
+     6.2
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_11"
+  },
+  {
+   "id": "seat_f0_t32_w",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    -3.62,
+    5.3
+   ],
+   "heading": -1.571,
+   "height": 0.45,
+   "approach": [
+    [
+     -4.34,
+     5.3
+    ],
+    [
+     -4.34,
+     6.2
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_10"
+  },
+  {
+   "id": "seat_f0_t33_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    -0.4,
+    4.68
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -0.4,
+     3.96
+    ],
+    [
+     0.5,
+     3.96
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t33_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    -0.4,
+    5.92
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -0.4,
+     6.64
+    ],
+    [
+     0.5,
+     6.64
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t34_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    5.0,
+    4.68
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     5.0,
+     3.96
+    ],
+    [
+     5.9,
+     3.96
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_12"
+  },
+  {
+   "id": "seat_f0_t34_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    5.0,
+    5.92
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     5.0,
+     6.64
+    ],
+    [
+     5.9,
+     6.64
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t34_e",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    5.62,
+    5.3
+   ],
+   "heading": 1.571,
+   "height": 0.45,
+   "approach": [
+    [
+     6.34,
+     5.3
+    ],
+    [
+     6.34,
+     6.2
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t34_w",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    4.38,
+    5.3
+   ],
+   "heading": -1.571,
+   "height": 0.45,
+   "approach": [
+    [
+     3.66,
+     5.3
+    ],
+    [
+     3.66,
+     6.2
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t35_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    7.3,
+    4.68
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     7.3,
+     3.96
+    ],
+    [
+     6.4,
+     3.96
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t35_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    7.3,
+    5.92
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     7.3,
+     6.64
+    ],
+    [
+     6.4,
+     6.64
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_13"
+  },
+  {
+   "id": "seat_f0_t41_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    -5.6,
+    7.28
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -5.6,
+     6.56
+    ],
+    [
+     -4.7,
+     6.56
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_14"
+  },
+  {
+   "id": "seat_f0_t41_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    -5.6,
+    8.52
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -5.6,
+     9.24
+    ],
+    [
+     -4.7,
+     9.24
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t42_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    -3.0,
+    7.28
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -3.0,
+     6.56
+    ],
+    [
+     -2.1,
+     6.56
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t42_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    -3.0,
+    8.52
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -3.0,
+     9.24
+    ],
+    [
+     -2.1,
+     9.24
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t43_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    -0.4,
+    7.28
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -0.4,
+     6.56
+    ],
+    [
+     0.5,
+     6.56
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_15"
+  },
+  {
+   "id": "seat_f0_t43_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    -0.4,
+    8.52
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -0.4,
+     9.24
+    ],
+    [
+     0.5,
+     9.24
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_16"
+  },
+  {
+   "id": "seat_f0_t44_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    5.0,
+    7.28
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     5.0,
+     6.56
+    ],
+    [
+     5.9,
+     6.56
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t44_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    5.0,
+    8.52
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     5.0,
+     9.24
+    ],
+    [
+     5.9,
+     9.24
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t45_n",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    7.3,
+    7.28
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     7.3,
+     6.56
+    ],
+    [
+     6.4,
+     6.56
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f0_t45_s",
+   "floor": "f0",
+   "zone": "z_f0_hall",
+   "type": "chair",
+   "family": "chair",
+   "style": "cane",
+   "position": [
+    7.3,
+    8.52
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     7.3,
+     9.24
+    ],
+    [
+     6.4,
+     9.24
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_c11_n",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -6.5,
+    -8.22
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -6.5,
+     -8.94
+    ],
+    [
+     -5.6,
+     -8.94
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_c11_s",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -6.5,
+    -6.98
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -6.5,
+     -6.26
+    ],
+    [
+     -5.6,
+     -6.26
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_c12_n",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -3.9,
+    -8.22
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -3.9,
+     -8.94
+    ],
+    [
+     -3.0,
+     -8.94
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_17"
+  },
+  {
+   "id": "seat_f1_c12_s",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -3.9,
+    -6.98
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -3.9,
+     -6.26
+    ],
+    [
+     -3.0,
+     -6.26
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_18"
+  },
+  {
+   "id": "seat_f1_c13_n",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -1.3,
+    -8.22
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -1.3,
+     -8.94
+    ],
+    [
+     -0.4,
+     -8.94
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_c13_s",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -1.3,
+    -6.98
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -1.3,
+     -6.26
+    ],
+    [
+     -0.4,
+     -6.26
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_c14_n",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    1.3,
+    -8.22
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     1.3,
+     -8.94
+    ],
+    [
+     2.2,
+     -8.94
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_19"
+  },
+  {
+   "id": "seat_f1_c14_s",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    1.3,
+    -6.98
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     1.3,
+     -6.26
+    ],
+    [
+     2.2,
+     -6.26
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_20"
+  },
+  {
+   "id": "seat_f1_c15_n",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    3.9,
+    -8.22
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     3.9,
+     -8.94
+    ],
+    [
+     4.8,
+     -8.94
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_c15_s",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    3.9,
+    -6.98
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     3.9,
+     -6.26
+    ],
+    [
+     4.8,
+     -6.26
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_c16_n",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    6.5,
+    -8.22
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     6.5,
+     -8.94
+    ],
+    [
+     7.4,
+     -8.94
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_21"
+  },
+  {
+   "id": "seat_f1_c16_s",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    6.5,
+    -6.98
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     6.5,
+     -6.26
+    ],
+    [
+     7.4,
+     -6.26
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_c21_n",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -6.5,
+    -5.62
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -6.5,
+     -6.34
+    ],
+    [
+     -5.6,
+     -6.34
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_c21_s",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -6.5,
+    -4.38
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -6.5,
+     -3.66
+    ],
+    [
+     -5.6,
+     -3.66
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_22"
+  },
+  {
+   "id": "seat_f1_c22_n",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -3.9,
+    -5.62
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -3.9,
+     -6.34
+    ],
+    [
+     -3.0,
+     -6.34
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_c22_s",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -3.9,
+    -4.38
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -3.9,
+     -3.66
+    ],
+    [
+     -3.0,
+     -3.66
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_c23_n",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -1.3,
+    -5.62
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     -1.3,
+     -6.34
+    ],
+    [
+     -0.4,
+     -6.34
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_23"
+  },
+  {
+   "id": "seat_f1_c23_s",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    -1.3,
+    -4.38
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     -1.3,
+     -3.66
+    ],
+    [
+     -0.4,
+     -3.66
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_24"
+  },
+  {
+   "id": "seat_f1_c24_n",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    1.3,
+    -5.62
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     1.3,
+     -6.34
+    ],
+    [
+     2.2,
+     -6.34
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_c24_s",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    1.3,
+    -4.38
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     1.3,
+     -3.66
+    ],
+    [
+     2.2,
+     -3.66
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_c25_n",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    3.9,
+    -5.62
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     3.9,
+     -6.34
+    ],
+    [
+     4.8,
+     -6.34
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_25"
+  },
+  {
+   "id": "seat_f1_c25_s",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    3.9,
+    -4.38
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     3.9,
+     -3.66
+    ],
+    [
+     4.8,
+     -3.66
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_26"
+  },
+  {
+   "id": "seat_f1_c26_n",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    6.5,
+    -5.62
+   ],
+   "heading": 3.142,
+   "height": 0.45,
+   "approach": [
+    [
+     6.5,
+     -6.34
+    ],
+    [
+     7.4,
+     -6.34
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_c26_s",
+   "floor": "f1",
+   "zone": "z_f1_covered",
+   "type": "chair",
+   "family": "chair",
+   "style": "bistro",
+   "position": [
+    6.5,
+    -4.38
+   ],
+   "heading": 0.0,
+   "height": 0.45,
+   "approach": [
+    [
+     6.5,
+     -3.66
+    ],
+    [
+     7.4,
+     -3.66
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o11_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -4.6,
+    -2.22
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     -4.6,
+     -2.94
+    ],
+    [
+     -3.7,
+     -2.94
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o11_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -4.6,
+    -0.98
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     -4.6,
+     -0.26
+    ],
+    [
+     -3.7,
+     -0.26
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o12_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -2.0,
+    -2.22
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     -2.0,
+     -2.94
+    ],
+    [
+     -1.1,
+     -2.94
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_27"
+  },
+  {
+   "id": "seat_f1_o12_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -2.0,
+    -0.98
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     -2.0,
+     -0.26
+    ],
+    [
+     -1.1,
+     -0.26
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_28"
+  },
+  {
+   "id": "seat_f1_o13_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    0.6,
+    -2.22
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     0.6,
+     -2.94
+    ],
+    [
+     1.5,
+     -2.94
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o13_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    0.6,
+    -0.98
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     0.6,
+     -0.26
+    ],
+    [
+     1.5,
+     -0.26
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o14_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    3.2,
+    -2.22
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     3.2,
+     -2.94
+    ],
+    [
+     4.1,
+     -2.94
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o14_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    3.2,
+    -0.98
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     3.2,
+     -0.26
+    ],
+    [
+     4.1,
+     -0.26
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o15_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    5.8,
+    -2.22
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     5.8,
+     -2.94
+    ],
+    [
+     6.7,
+     -2.94
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o15_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    5.8,
+    -0.98
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     5.8,
+     -0.26
+    ],
+    [
+     6.7,
+     -0.26
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o21_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -4.6,
+    0.38
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     -4.6,
+     -0.34
+    ],
+    [
+     -3.7,
+     -0.34
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o21_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -4.6,
+    1.62
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     -4.6,
+     2.34
+    ],
+    [
+     -3.7,
+     2.34
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o22_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -2.0,
+    0.38
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     -2.0,
+     -0.34
+    ],
+    [
+     -1.1,
+     -0.34
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o22_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -2.0,
+    1.62
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     -2.0,
+     2.34
+    ],
+    [
+     -1.1,
+     2.34
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o23_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    0.6,
+    0.38
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     0.6,
+     -0.34
+    ],
+    [
+     1.5,
+     -0.34
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o23_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    0.6,
+    1.62
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     0.6,
+     2.34
+    ],
+    [
+     1.5,
+     2.34
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_29"
+  },
+  {
+   "id": "seat_f1_o24_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    3.2,
+    0.38
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     3.2,
+     -0.34
+    ],
+    [
+     4.1,
+     -0.34
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o24_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    3.2,
+    1.62
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     3.2,
+     2.34
+    ],
+    [
+     4.1,
+     2.34
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o25_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    5.8,
+    0.38
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     5.8,
+     -0.34
+    ],
+    [
+     6.7,
+     -0.34
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o25_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    5.8,
+    1.62
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     5.8,
+     2.34
+    ],
+    [
+     6.7,
+     2.34
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o31_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -4.6,
+    2.98
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     -4.6,
+     2.26
+    ],
+    [
+     -3.7,
+     2.26
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_30"
+  },
+  {
+   "id": "seat_f1_o31_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -4.6,
+    4.22
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     -4.6,
+     4.94
+    ],
+    [
+     -3.7,
+     4.94
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o32_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -2.0,
+    2.98
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     -2.0,
+     2.26
+    ],
+    [
+     -1.1,
+     2.26
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o32_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -2.0,
+    4.22
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     -2.0,
+     4.94
+    ],
+    [
+     -1.1,
+     4.94
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o33_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    0.6,
+    2.98
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     0.6,
+     2.26
+    ],
+    [
+     1.5,
+     2.26
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_31"
+  },
+  {
+   "id": "seat_f1_o33_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    0.6,
+    4.22
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     0.6,
+     4.94
+    ],
+    [
+     1.5,
+     4.94
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_32"
+  },
+  {
+   "id": "seat_f1_o34_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    3.2,
+    2.98
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     3.2,
+     2.26
+    ],
+    [
+     4.1,
+     2.26
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o34_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    3.2,
+    4.22
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     3.2,
+     4.94
+    ],
+    [
+     4.1,
+     4.94
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o35_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    5.8,
+    2.98
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     5.8,
+     2.26
+    ],
+    [
+     6.7,
+     2.26
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o35_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    5.8,
+    4.22
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     6.7,
+     4.94
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o41_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -4.6,
+    5.58
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     -4.6,
+     4.86
+    ],
+    [
+     -3.7,
+     4.86
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o41_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -4.6,
+    6.82
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     -4.6,
+     7.54
+    ],
+    [
+     -3.7,
+     7.54
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o42_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -2.0,
+    5.58
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     -2.0,
+     4.86
+    ],
+    [
+     -1.1,
+     4.86
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o42_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -2.0,
+    6.82
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     -2.0,
+     7.54
+    ],
+    [
+     -1.1,
+     7.54
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_33"
+  },
+  {
+   "id": "seat_f1_o43_n",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    0.6,
+    5.58
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     0.6,
+     4.86
+    ],
+    [
+     1.5,
+     4.86
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o43_s",
+   "floor": "f1",
+   "zone": "z_f1_terrace",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    0.6,
+    6.82
+   ],
+   "heading": 0.0,
+   "height": 0.58,
+   "approach": [
+    [
+     0.6,
+     7.54
+    ],
+    [
+     1.5,
+     7.54
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o51_n",
+   "floor": "f1",
+   "zone": "z_f1_balcony",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -4.6,
+    8.28
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     -4.6,
+     7.56
+    ],
+    [
+     -3.7,
+     7.56
+    ]
+   ],
+   "enabled": true
+  },
+  {
+   "id": "seat_f1_o52_n",
+   "floor": "f1",
+   "zone": "z_f1_balcony",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    -2.0,
+    8.28
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     -2.0,
+     7.56
+    ],
+    [
+     -1.1,
+     7.56
+    ]
+   ],
+   "enabled": true,
+   "npcOccupant": "npc_34"
+  },
+  {
+   "id": "seat_f1_o53_n",
+   "floor": "f1",
+   "zone": "z_f1_balcony",
+   "type": "chair",
+   "family": "chair",
+   "style": "stool_wood",
+   "position": [
+    0.6,
+    8.28
+   ],
+   "heading": 3.142,
+   "height": 0.58,
+   "approach": [
+    [
+     0.6,
+     7.56
+    ],
+    [
+     1.5,
+     7.56
+    ]
+   ],
+   "enabled": true
+  }
+ ],
+ "furniture": [
+  {
+   "id": "fn_f0_counter",
+   "family": "bar_counter",
+   "floor": "f0",
+   "position": [
+    -1.2,
+    -4.8
+   ],
+   "heading": 0,
+   "size": [
+    9.6,
+    0.8
+   ],
+   "variant": "panelled"
+  },
+  {
+   "id": "fn_f0_counter_end_w",
+   "family": "bar_counter",
+   "floor": "f0",
+   "position": [
+    -6.3,
+    -5.65
+   ],
+   "heading": -1.571,
+   "size": [
+    1.1,
+    0.6
+   ],
+   "variant": "panelled"
+  },
+  {
+   "id": "fn_f0_counter_end_e",
+   "family": "bar_counter",
+   "floor": "f0",
+   "position": [
+    3.9,
+    -5.65
+   ],
+   "heading": 1.571,
+   "size": [
+    1.1,
+    0.6
+   ],
+   "variant": "panelled"
+  },
+  {
+   "id": "fn_f0_backbar_1",
+   "family": "back_bar_shelf",
+   "floor": "f0",
+   "position": [
+    -3.7,
+    -6.25
+   ],
+   "heading": 0,
+   "size": [
+    4.4,
+    0.35
+   ],
+   "variant": "panelled",
+   "collide": false
+  },
+  {
+   "id": "fn_f0_backbar_2",
+   "family": "back_bar_shelf",
+   "floor": "f0",
+   "position": [
+    1.1,
+    -6.25
+   ],
+   "heading": 0,
+   "size": [
+    4.4,
+    0.35
+   ],
+   "variant": "panelled",
+   "collide": false
+  },
+  {
+   "id": "fn_f0_panel_back_w",
+   "family": "wood_panel",
+   "floor": "f0",
+   "position": [
+    -7.05,
+    -6.25
+   ],
+   "heading": 0,
+   "size": [
+    2.1,
+    0.3
+   ],
+   "y": 3.4,
+   "collide": false
+  },
+  {
+   "id": "fn_f0_panel_back_e",
+   "family": "wood_panel",
+   "floor": "f0",
+   "position": [
+    4.1,
+    -6.25
+   ],
+   "heading": 0,
+   "size": [
+    1.6,
+    0.3
+   ],
+   "y": 3.4,
+   "collide": false
+  },
+  {
+   "id": "fn_f0_panel_staff_1",
+   "family": "wood_panel",
+   "floor": "f0",
+   "position": [
+    5.575,
+    -4.55
+   ],
+   "heading": 0,
+   "size": [
+    1.15,
+    0.3
+   ],
+   "y": 3.4
+  },
+  {
+   "id": "fn_f0_panel_staff_2",
+   "family": "wood_panel",
+   "floor": "f0",
+   "position": [
+    7.725,
+    -4.55
+   ],
+   "heading": 0,
+   "size": [
+    0.95,
+    0.3
+   ],
+   "y": 3.4
+  },
+  {
+   "id": "fn_f0_panel_left",
+   "family": "wood_panel",
+   "floor": "f0",
+   "position": [
+    -8.05,
+    -3.0
+   ],
+   "heading": 1.571,
+   "size": [
+    2.6,
+    0.3
+   ],
+   "y": 2.2,
+   "collide": false
+  },
+  {
+   "id": "fn_f0_t11",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    -5.6,
+    0.1
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t11",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    -5.6,
+    0.1
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t12",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    -3.0,
+    0.1
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t12",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    -3.0,
+    0.1
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t13",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    -0.4,
+    0.1
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t13",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    -0.4,
+    0.1
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t14",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    5.0,
+    0.1
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t14",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    5.0,
+    0.1
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t15",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    7.3,
+    0.1
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t15",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    7.3,
+    0.1
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t21",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    -5.6,
+    2.7
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t21",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    -5.6,
+    2.7
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t22",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    -3.0,
+    2.7
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t22",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    -3.0,
+    2.7
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t23",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    -0.4,
+    2.7
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t23",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    -0.4,
+    2.7
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t24",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    5.0,
+    2.7
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t24",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    5.0,
+    2.7
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t25",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    7.3,
+    2.7
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t25",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    7.3,
+    2.7
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t31",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    -5.6,
+    5.3
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t31",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    -5.6,
+    5.3
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t32",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    -3.0,
+    5.3
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t32",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    -3.0,
+    5.3
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t33",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    -0.4,
+    5.3
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t33",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    -0.4,
+    5.3
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t34",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    5.0,
+    5.3
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t34",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    5.0,
+    5.3
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t35",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    7.3,
+    5.3
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t35",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    7.3,
+    5.3
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t41",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    -5.6,
+    7.9
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t41",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    -5.6,
+    7.9
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t42",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    -3.0,
+    7.9
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t42",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    -3.0,
+    7.9
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t43",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    -0.4,
+    7.9
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t43",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    -0.4,
+    7.9
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t44",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    5.0,
+    7.9
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t44",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    5.0,
+    7.9
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_t45",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f0",
+   "position": [
+    7.3,
+    7.9
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f0_dome_t45",
+   "family": "lamp_pendant",
+   "floor": "f0",
+   "position": [
+    7.3,
+    7.9
+   ],
+   "heading": 0,
+   "y": 2.45,
+   "variant": "dome"
+  },
+  {
+   "id": "fn_f0_fan_1",
+   "family": "ceiling_fan",
+   "floor": "f0",
+   "position": [
+    -4.3,
+    -2.2
+   ],
+   "heading": 0,
+   "y": 3.1
+  },
+  {
+   "id": "fn_f0_fan_2",
+   "family": "ceiling_fan",
+   "floor": "f0",
+   "position": [
+    2.3,
+    -1.6
+   ],
+   "heading": 0,
+   "y": 3.1
+  },
+  {
+   "id": "fn_f0_fan_3",
+   "family": "ceiling_fan",
+   "floor": "f0",
+   "position": [
+    -1.7,
+    4.0
+   ],
+   "heading": 0,
+   "y": 3.1
+  },
+  {
+   "id": "fn_f0_fan_4",
+   "family": "ceiling_fan",
+   "floor": "f0",
+   "position": [
+    2.6,
+    5.0
+   ],
+   "heading": 0,
+   "y": 3.1
+  },
+  {
+   "id": "fn_f0_fan_5",
+   "family": "ceiling_fan",
+   "floor": "f0",
+   "position": [
+    6.2,
+    1.4
+   ],
+   "heading": 0,
+   "y": 3.1
+  },
+  {
+   "id": "fn_f0_wallfan_1",
+   "family": "wall_fan",
+   "floor": "f0",
+   "position": [
+    8.12,
+    -1.0
+   ],
+   "heading": 1.571,
+   "y": 2.7
+  },
+  {
+   "id": "fn_f0_wallfan_2",
+   "family": "wall_fan",
+   "floor": "f0",
+   "position": [
+    8.12,
+    4.3
+   ],
+   "heading": 1.571,
+   "y": 2.7
+  },
+  {
+   "id": "fn_f0_wallfan_3",
+   "family": "wall_fan",
+   "floor": "f0",
+   "position": [
+    -8.12,
+    0.6
+   ],
+   "heading": -1.571,
+   "y": 2.7
+  },
+  {
+   "id": "fn_f0_plant_1",
+   "family": "plant",
+   "floor": "f0",
+   "position": [
+    7.75,
+    -3.95
+   ],
+   "heading": 0
+  },
+  {
+   "id": "fn_f0_plant_2",
+   "family": "plant",
+   "floor": "f0",
+   "position": [
+    -7.75,
+    -3.95
+   ],
+   "heading": 0
+  },
+  {
+   "id": "fn_f1_awning",
+   "family": "awning",
+   "floor": "f1",
+   "position": [
+    0.0,
+    -7.05
+   ],
+   "heading": 0,
+   "size": [
+    16.3,
+    5.0
+   ],
+   "y": 3.0
+  },
+  {
+   "id": "fn_f1_wallfan_1",
+   "family": "wall_fan",
+   "floor": "f1",
+   "position": [
+    -5.6,
+    -9.41
+   ],
+   "heading": 3.142,
+   "y": 2.55
+  },
+  {
+   "id": "fn_f1_wallfan_2",
+   "family": "wall_fan",
+   "floor": "f1",
+   "position": [
+    4.0,
+    -9.41
+   ],
+   "heading": 3.142,
+   "y": 2.55
+  },
+  {
+   "id": "fn_f1_wallfan_3",
+   "family": "wall_fan",
+   "floor": "f1",
+   "position": [
+    6.9,
+    -9.41
+   ],
+   "heading": 3.142,
+   "y": 2.55
+  },
+  {
+   "id": "fn_f1_c11",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    -6.5,
+    -7.6
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_c12",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    -3.9,
+    -7.6
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_c13",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    -1.3,
+    -7.6
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_c14",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    1.3,
+    -7.6
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_c15",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    3.9,
+    -7.6
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_c16",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    6.5,
+    -7.6
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_c21",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    -6.5,
+    -5.0
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_c22",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    -3.9,
+    -5.0
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_c23",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    -1.3,
+    -5.0
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_c24",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    1.3,
+    -5.0
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_c25",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    3.9,
+    -5.0
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_c26",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    6.5,
+    -5.0
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_tree_pit",
+   "family": "tree_pit",
+   "floor": "f1",
+   "position": [
+    5.4,
+    6.6
+   ],
+   "heading": 0,
+   "size": [
+    1.5,
+    1.5
+   ]
+  },
+  {
+   "id": "fn_f1_o11",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    -4.6,
+    -1.6
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o12",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    -2.0,
+    -1.6
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o13",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    0.6,
+    -1.6
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o14",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    3.2,
+    -1.6
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o15",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    5.8,
+    -1.6
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o21",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    -4.6,
+    1.0
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o22",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    -2.0,
+    1.0
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o23",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    0.6,
+    1.0
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o24",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    3.2,
+    1.0
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o25",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    5.8,
+    1.0
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o31",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    -4.6,
+    3.6
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o32",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    -2.0,
+    3.6
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o33",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    0.6,
+    3.6
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o34",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    3.2,
+    3.6
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o35",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    5.8,
+    3.6
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o41",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    -4.6,
+    6.2
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o42",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    -2.0,
+    6.2
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o43",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    0.6,
+    6.2
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o51",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    -4.6,
+    8.9
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o52",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    -2.0,
+    8.9
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_o53",
+   "family": "table_square",
+   "variant": "marble",
+   "floor": "f1",
+   "position": [
+    0.6,
+    8.9
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_globe_1",
+   "family": "globe_post",
+   "floor": "f1",
+   "position": [
+    -7.85,
+    -3.4
+   ],
+   "heading": 0,
+   "y": 2.3
+  },
+  {
+   "id": "fn_f1_globe_2",
+   "family": "globe_post",
+   "floor": "f1",
+   "position": [
+    -7.85,
+    1.2
+   ],
+   "heading": 0,
+   "y": 2.3
+  },
+  {
+   "id": "fn_f1_globe_3",
+   "family": "globe_post",
+   "floor": "f1",
+   "position": [
+    -7.85,
+    9.4
+   ],
+   "heading": 0,
+   "y": 2.3
+  },
+  {
+   "id": "fn_f1_globe_4",
+   "family": "globe_post",
+   "floor": "f1",
+   "position": [
+    7.85,
+    -3.4
+   ],
+   "heading": 0,
+   "y": 2.3
+  },
+  {
+   "id": "fn_f1_globe_5",
+   "family": "globe_post",
+   "floor": "f1",
+   "position": [
+    7.85,
+    1.2
+   ],
+   "heading": 0,
+   "y": 2.3
+  },
+  {
+   "id": "fn_f1_globe_6",
+   "family": "globe_post",
+   "floor": "f1",
+   "position": [
+    7.85,
+    4.0
+   ],
+   "heading": 0,
+   "y": 2.3
+  },
+  {
+   "id": "fn_f1_globe_7",
+   "family": "globe_post",
+   "floor": "f1",
+   "position": [
+    7.85,
+    9.4
+   ],
+   "heading": 0,
+   "y": 2.3
+  },
+  {
+   "id": "fn_f1_globe_8",
+   "family": "globe_post",
+   "floor": "f1",
+   "position": [
+    -3.3,
+    9.45
+   ],
+   "heading": 0,
+   "y": 2.3
+  },
+  {
+   "id": "fn_f1_globe_9",
+   "family": "globe_post",
+   "floor": "f1",
+   "position": [
+    1.9,
+    9.45
+   ],
+   "heading": 0,
+   "y": 2.3
+  },
+  {
+   "id": "fn_f1_planter_1",
+   "family": "planter",
+   "floor": "f1",
+   "position": [
+    -7.6,
+    -2.3
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_planter_2",
+   "family": "planter",
+   "floor": "f1",
+   "position": [
+    7.6,
+    -2.3
+   ],
+   "heading": 0,
+   "size": [
+    0.8,
+    0.8
+   ]
+  },
+  {
+   "id": "fn_f1_plant_1",
+   "family": "plant",
+   "floor": "f1",
+   "position": [
+    3.9,
+    9.35
+   ],
+   "heading": 0
+  }
+ ],
+ "signs": [
+  {
+   "id": "sg_f0_backbar",
+   "floor": "f0",
+   "title": "BOB'S BAR",
+   "subtitle": "",
+   "position": [
+    -1.3,
+    3.2,
+    -6.36
+   ],
+   "heading": 0,
+   "width": 2.0,
+   "height": 0.42
+  },
+  {
+   "id": "sg_f0_bar_plaque",
+   "floor": "f0",
+   "title": "BAR",
+   "subtitle": "",
+   "position": [
+    5.575,
+    2.75,
+    -4.38
+   ],
+   "heading": 0,
+   "width": 0.55,
+   "height": 0.24
+  }
+ ],
+ "decals": [
+  {
+   "id": "dc_f0_mosaic",
+   "floor": "f0",
+   "pattern": "pebble_mosaic",
+   "position": [
+    -2.85,
+    0.025,
+    6.6
+   ],
+   "heading": 0,
+   "width": 7.3,
+   "height": 5.6,
+   "vertical": false
+  },
+  {
+   "id": "dc_f0_band_1",
+   "floor": "f0",
+   "pattern": "band",
+   "position": [
+    -2.85,
+    0.027,
+    3.75
+   ],
+   "heading": 0,
+   "width": 7.5,
+   "height": 0.12,
+   "vertical": false
+  },
+  {
+   "id": "dc_f0_band_2",
+   "floor": "f0",
+   "pattern": "band",
+   "position": [
+    -2.85,
+    0.027,
+    9.45
+   ],
+   "heading": 0,
+   "width": 7.5,
+   "height": 0.12,
+   "vertical": false
+  },
+  {
+   "id": "dc_f0_band_3",
+   "floor": "f0",
+   "pattern": "band",
+   "position": [
+    0.82,
+    0.027,
+    6.6
+   ],
+   "heading": 0,
+   "width": 0.12,
+   "height": 5.8,
+   "vertical": false
+  },
+  {
+   "id": "dc_f0_band_4",
+   "floor": "f0",
+   "pattern": "band",
+   "position": [
+    -6.52,
+    0.027,
+    6.6
+   ],
+   "heading": 0,
+   "width": 0.12,
+   "height": 5.8,
+   "vertical": false
+  },
+  {
+   "id": "dc_f0_band_5",
+   "floor": "f0",
+   "pattern": "band",
+   "position": [
+    -1.6,
+    0.027,
+    -4.15
+   ],
+   "heading": 0,
+   "width": 13.2,
+   "height": 0.14,
+   "vertical": false
+  },
+  {
+   "id": "dc_f0_band_6",
+   "floor": "f0",
+   "pattern": "band",
+   "position": [
+    8.0,
+    0.027,
+    2.6
+   ],
+   "heading": 0,
+   "width": 0.14,
+   "height": 13.2,
+   "vertical": false
+  },
+  {
+   "id": "dc_f0_band_7",
+   "floor": "f0",
+   "pattern": "band",
+   "position": [
+    -8.0,
+    0.027,
+    -0.9
+   ],
+   "heading": 0,
+   "width": 0.14,
+   "height": 6.2,
+   "vertical": false
+  },
+  {
+   "id": "dc_f1_mural",
+   "floor": "f1",
+   "pattern": "mural",
+   "position": [
+    -0.8,
+    1.75,
+    -9.43
+   ],
+   "heading": 0,
+   "width": 5.6,
+   "height": 2.8,
+   "vertical": true
+  }
+ ],
+ "lights": [
+  {
+   "id": "lt_f0_1",
+   "floor": "f0",
+   "kind": "point",
+   "position": [
+    -3.0,
+    2.9,
+    -3.4
+   ],
+   "color": "#ffd9ab",
+   "intensity": 8,
+   "distance": 9
+  },
+  {
+   "id": "lt_f0_2",
+   "floor": "f0",
+   "kind": "point",
+   "position": [
+    1.8,
+    2.9,
+    -3.4
+   ],
+   "color": "#ffd9ab",
+   "intensity": 8,
+   "distance": 9
+  },
+  {
+   "id": "lt_f0_3",
+   "floor": "f0",
+   "kind": "point",
+   "position": [
+    -3.0,
+    2.9,
+    1.5
+   ],
+   "color": "#ffd9ab",
+   "intensity": 8,
+   "distance": 9
+  },
+  {
+   "id": "lt_f0_4",
+   "floor": "f0",
+   "kind": "point",
+   "position": [
+    5.5,
+    2.9,
+    1.5
+   ],
+   "color": "#ffd9ab",
+   "intensity": 8,
+   "distance": 9
+  },
+  {
+   "id": "lt_f0_5",
+   "floor": "f0",
+   "kind": "point",
+   "position": [
+    -3.0,
+    2.9,
+    6.0
+   ],
+   "color": "#ffd9ab",
+   "intensity": 8,
+   "distance": 9
+  },
+  {
+   "id": "lt_f0_6",
+   "floor": "f0",
+   "kind": "point",
+   "position": [
+    4.5,
+    2.9,
+    6.6
+   ],
+   "color": "#ffd9ab",
+   "intensity": 8,
+   "distance": 9
+  },
+  {
+   "id": "lt_f1_1",
+   "floor": "f1",
+   "kind": "point",
+   "position": [
+    -4.0,
+    2.7,
+    -6.6
+   ],
+   "color": "#ffc98a",
+   "intensity": 8,
+   "distance": 10
+  },
+  {
+   "id": "lt_f1_2",
+   "floor": "f1",
+   "kind": "point",
+   "position": [
+    3.5,
+    2.7,
+    -6.6
+   ],
+   "color": "#ffc98a",
+   "intensity": 8,
+   "distance": 10
+  },
+  {
+   "id": "lt_f1_3",
+   "floor": "f1",
+   "kind": "point",
+   "position": [
+    -3.0,
+    2.7,
+    1.5
+   ],
+   "color": "#ffc98a",
+   "intensity": 8,
+   "distance": 10
+  },
+  {
+   "id": "lt_f1_4",
+   "floor": "f1",
+   "kind": "point",
+   "position": [
+    2.5,
+    2.7,
+    2.5
+   ],
+   "color": "#ffc98a",
+   "intensity": 8,
+   "distance": 10
+  },
+  {
+   "id": "lt_f1_5",
+   "floor": "f1",
+   "kind": "point",
+   "position": [
+    -1.0,
+    2.7,
+    8.0
+   ],
+   "color": "#ffc98a",
+   "intensity": 8,
+   "distance": 10
+  },
+  {
+   "id": "lt_f1_6",
+   "floor": "f1",
+   "kind": "point",
+   "position": [
+    7.6,
+    2.7,
+    4.0
+   ],
+   "color": "#ffc98a",
+   "intensity": 8,
+   "distance": 10
+  }
+ ],
+ "audio": {
+  "zones": [
+   {
+    "id": "a_f0",
+    "floor": "f0",
+    "chatter": 0.6,
+    "music": 0.3,
+    "lowpassHz": 2000,
+    "streetLeak": 0.2
+   },
+   {
+    "id": "a_f1",
+    "floor": "f1",
+    "chatter": 0.5,
+    "music": 0.25,
+    "lowpassHz": 2800,
+    "streetLeak": 0.35
+   }
+  ]
+ },
+ "patrons": [
+  {
+   "id": "npc_01",
+   "floor": "f0",
+   "pose": "seated",
+   "position": [
+    -3.2,
+    -3.75
+   ],
+   "heading": 0.0,
+   "seatId": "seat_f0_bar_04",
+   "palette": 0,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "drinker"
+  },
+  {
+   "id": "npc_02",
+   "floor": "f0",
+   "pose": "seated",
+   "position": [
+    -4.8,
+    -3.75
+   ],
+   "heading": 0.0,
+   "seatId": "seat_f0_bar_05",
+   "palette": 1,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "drinker"
+  },
+  {
+   "id": "npc_03",
+   "floor": "f0",
+   "pose": "seated",
+   "position": [
+    0.0,
+    -3.75
+   ],
+   "heading": 0.0,
+   "seatId": "seat_f0_bar_02",
+   "palette": 2,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "drinker"
+  },
+  {
+   "id": "npc_04",
+   "floor": "f0",
+   "pose": "seated",
+   "position": [
+    -3.0,
+    -0.52
+   ],
+   "heading": 3.142,
+   "seatId": "seat_f0_t12_n",
+   "palette": 4,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_05",
+   "floor": "f0",
+   "pose": "seated",
+   "position": [
+    -3.0,
+    0.72
+   ],
+   "heading": 0.0,
+   "seatId": "seat_f0_t12_s",
+   "palette": 5,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_06",
+   "floor": "f0",
+   "pose": "seated",
+   "position": [
+    4.38,
+    0.1
+   ],
+   "heading": -1.571,
+   "seatId": "seat_f0_t14_w",
+   "palette": 0,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_07",
+   "floor": "f0",
+   "pose": "seated",
+   "position": [
+    5.62,
+    0.1
+   ],
+   "heading": 1.571,
+   "seatId": "seat_f0_t14_e",
+   "palette": 1,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_08",
+   "floor": "f0",
+   "pose": "seated",
+   "position": [
+    -5.6,
+    2.08
+   ],
+   "heading": 3.142,
+   "seatId": "seat_f0_t21_n",
+   "palette": 2,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_09",
+   "floor": "f0",
+   "pose": "seated",
+   "position": [
+    -0.4,
+    3.32
+   ],
+   "heading": 0.0,
+   "seatId": "seat_f0_t23_s",
+   "palette": 3,
+   "presence": [
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_10",
+   "floor": "f0",
+   "pose": "seated",
+   "position": [
+    -3.62,
+    5.3
+   ],
+   "heading": -1.571,
+   "seatId": "seat_f0_t32_w",
+   "palette": 4,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_11",
+   "floor": "f0",
+   "pose": "seated",
+   "position": [
+    -2.38,
+    5.3
+   ],
+   "heading": 1.571,
+   "seatId": "seat_f0_t32_e",
+   "palette": 5,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_12",
+   "floor": "f0",
+   "pose": "seated",
+   "position": [
+    5.0,
+    4.68
+   ],
+   "heading": 3.142,
+   "seatId": "seat_f0_t34_n",
+   "palette": 0,
+   "presence": [
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_13",
+   "floor": "f0",
+   "pose": "seated",
+   "position": [
+    7.3,
+    5.92
+   ],
+   "heading": 0.0,
+   "seatId": "seat_f0_t35_s",
+   "palette": 1,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_14",
+   "floor": "f0",
+   "pose": "seated",
+   "position": [
+    -5.6,
+    7.28
+   ],
+   "heading": 3.142,
+   "seatId": "seat_f0_t41_n",
+   "palette": 2,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_15",
+   "floor": "f0",
+   "pose": "seated",
+   "position": [
+    -0.4,
+    7.28
+   ],
+   "heading": 3.142,
+   "seatId": "seat_f0_t43_n",
+   "palette": 3,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_16",
+   "floor": "f0",
+   "pose": "seated",
+   "position": [
+    -0.4,
+    8.52
+   ],
+   "heading": 0.0,
+   "seatId": "seat_f0_t43_s",
+   "palette": 4,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_17",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    -3.9,
+    -8.22
+   ],
+   "heading": 3.142,
+   "seatId": "seat_f1_c12_n",
+   "palette": 5,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "drinker"
+  },
+  {
+   "id": "npc_18",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    -3.9,
+    -6.98
+   ],
+   "heading": 0.0,
+   "seatId": "seat_f1_c12_s",
+   "palette": 0,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_19",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    1.3,
+    -8.22
+   ],
+   "heading": 3.142,
+   "seatId": "seat_f1_c14_n",
+   "palette": 1,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "drinker"
+  },
+  {
+   "id": "npc_20",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    1.3,
+    -6.98
+   ],
+   "heading": 0.0,
+   "seatId": "seat_f1_c14_s",
+   "palette": 2,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_21",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    6.5,
+    -8.22
+   ],
+   "heading": 3.142,
+   "seatId": "seat_f1_c16_n",
+   "palette": 3,
+   "presence": [
+    "night"
+   ],
+   "role": "drinker"
+  },
+  {
+   "id": "npc_22",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    -6.5,
+    -4.38
+   ],
+   "heading": 0.0,
+   "seatId": "seat_f1_c21_s",
+   "palette": 4,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_23",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    -1.3,
+    -5.62
+   ],
+   "heading": 3.142,
+   "seatId": "seat_f1_c23_n",
+   "palette": 5,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "drinker"
+  },
+  {
+   "id": "npc_24",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    -1.3,
+    -4.38
+   ],
+   "heading": 0.0,
+   "seatId": "seat_f1_c23_s",
+   "palette": 0,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_25",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    3.9,
+    -5.62
+   ],
+   "heading": 3.142,
+   "seatId": "seat_f1_c25_n",
+   "palette": 1,
+   "presence": [
+    "night"
+   ],
+   "role": "drinker"
+  },
+  {
+   "id": "npc_26",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    3.9,
+    -4.38
+   ],
+   "heading": 0.0,
+   "seatId": "seat_f1_c25_s",
+   "palette": 2,
+   "presence": [
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_27",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    -2.0,
+    -2.22
+   ],
+   "heading": 3.142,
+   "seatId": "seat_f1_o12_n",
+   "palette": 3,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "drinker"
+  },
+  {
+   "id": "npc_28",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    -2.0,
+    -0.98
+   ],
+   "heading": 0.0,
+   "seatId": "seat_f1_o12_s",
+   "palette": 4,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_29",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    0.6,
+    1.62
+   ],
+   "heading": 0.0,
+   "seatId": "seat_f1_o23_s",
+   "palette": 5,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "drinker"
+  },
+  {
+   "id": "npc_30",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    -4.6,
+    2.98
+   ],
+   "heading": 3.142,
+   "seatId": "seat_f1_o31_n",
+   "palette": 0,
+   "presence": [
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_31",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    0.6,
+    2.98
+   ],
+   "heading": 3.142,
+   "seatId": "seat_f1_o33_n",
+   "palette": 1,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "drinker"
+  },
+  {
+   "id": "npc_32",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    0.6,
+    4.22
+   ],
+   "heading": 0.0,
+   "seatId": "seat_f1_o33_s",
+   "palette": 2,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_33",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    -2.0,
+    6.82
+   ],
+   "heading": 0.0,
+   "seatId": "seat_f1_o42_s",
+   "palette": 3,
+   "presence": [
+    "night"
+   ],
+   "role": "drinker"
+  },
+  {
+   "id": "npc_34",
+   "floor": "f1",
+   "pose": "seated",
+   "position": [
+    -2.0,
+    8.28
+   ],
+   "heading": 3.142,
+   "seatId": "seat_f1_o52_n",
+   "palette": 4,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "diner"
+  },
+  {
+   "id": "npc_90",
+   "floor": "f0",
+   "pose": "standing",
+   "position": [
+    4.2,
+    -3.0
+   ],
+   "heading": -1.571,
+   "palette": 1,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "drinker"
+  },
+  {
+   "id": "staff_bar_1",
+   "floor": "f0",
+   "pose": "standing",
+   "position": [
+    -3.6,
+    -5.6
+   ],
+   "heading": 3.1416,
+   "palette": 1,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "bartender",
+   "workX": [
+    -5.6,
+    -1.6
+   ]
+  },
+  {
+   "id": "staff_bar_2",
+   "floor": "f0",
+   "pose": "standing",
+   "position": [
+    1.5,
+    -5.6
+   ],
+   "heading": 3.1416,
+   "palette": 4,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "bartender",
+   "workX": [
+    -1.0,
+    3.2
+   ]
+  },
+  {
+   "id": "staff_bar_3",
+   "floor": "f0",
+   "pose": "standing",
+   "position": [
+    -1.2,
+    -5.6
+   ],
+   "heading": 3.1416,
+   "palette": 3,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "bartender",
+   "workX": [
+    -3.0,
+    0.6
+   ]
+  },
+  {
+   "id": "staff_wait_1",
+   "floor": "f0",
+   "pose": "standing",
+   "position": [
+    2.5,
+    3.0
+   ],
+   "heading": 3.1416,
+   "palette": 2,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "waiter"
+  },
+  {
+   "id": "staff_wait_2",
+   "floor": "f1",
+   "pose": "standing",
+   "position": [
+    0.0,
+    -3.2
+   ],
+   "heading": 3.1416,
+   "palette": 5,
+   "presence": [
+    "day",
+    "sunset",
+    "night"
+   ],
+   "role": "waiter"
+  },
+  {
+   "id": "staff_wait_3",
+   "floor": "f1",
+   "pose": "standing",
+   "position": [
+    -1.0,
+    4.9
+   ],
+   "heading": 3.1416,
+   "palette": 3,
+   "presence": [
+    "sunset",
+    "night"
+   ],
+   "role": "waiter"
+  }
+ ],
+ "missionAnchors": [
+  {
+   "id": "ma_f0_bar",
+   "floor": "f0",
+   "zoneId": "z_f0_bar",
+   "semanticRole": "bar_service_point",
+   "position": [
+    -1.5,
+    -3.0
+   ],
+   "tags": [
+    "bar"
+   ],
+   "enabledForGameplay": false
+  },
+  {
+   "id": "ma_f1_table",
+   "floor": "f1",
+   "zoneId": "z_f1_terrace",
+   "semanticRole": "meeting_table",
+   "position": [
+    -0.7,
+    2.3
+   ],
+   "tags": [
+    "table"
+   ],
+   "enabledForGameplay": false
+  },
+  {
+   "id": "ma_f1_lookout",
+   "floor": "f1",
+   "zoneId": "z_f1_balcony",
+   "semanticRole": "street_lookout",
+   "position": [
+    1.9,
+    9.2
+   ],
+   "tags": [
+    "balcony",
+    "lookout"
+   ],
+   "enabledForGameplay": false
+  }
+ ],
+ "palette": {
+  "wood": "#6b3f22",
+  "woodDark": "#3e2216",
+  "metal": "#262220",
+  "cushion": "#c98a2e",
+  "cushionAlt": "#3b2418",
+  "plant": "#3f7a3f",
+  "pot": "#8a5a3a",
+  "glass": "#9fc4d8",
+  "bottleA": "#2f6b3a",
+  "bottleB": "#8a5a1f",
+  "bottleC": "#c9c3a0",
+  "bottleD": "#6b2a2a",
+  "lamp": "#ffe2b0",
+  "screen": "#79a8d8",
+  "rail": "#1f1e1d",
+  "door": "#3e2216",
+  "marble": "#ebe9e4",
+  "marbleEdge": "#c9c6c0",
+  "tin": "#d8a822",
+  "tableNumber": "#f2b705",
+  "chairMetal": "#3a2418",
+  "chairSlat": "#4a2c1c",
+  "cane": "#b8925a",
+  "globe": "#fff1d6"
+ },
+ "venueType": "bar",
+ "music": {
+  "style": "pub_retro"
+ },
+ "staffOutfit": "black_red",
+ "lighting": {
+  "profile": "warm_pub",
+  "accents": []
+ }
+}

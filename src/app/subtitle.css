@@ -1,0 +1,6 @@
+.subtitle { position: absolute; left: 50%; bottom: 64px; transform: translateX(-50%); max-width: min(78vw, 900px); padding: 4px 12px; background: rgba(8,8,14,.55); border-radius: 4px; font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 15px; line-height: 1.35; color: #f4ecd8; text-shadow: 0 1px 2px #000; pointer-events: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; animation: subtitle-in .15s ease-out; transition: opacity .4s; }
+.subtitle.out { opacity: 0; }
+.subtitle .who { color: #ffcf6e; font-weight: 600; }
+.subtitle .gloss { color: #cfc6b4; font-style: italic; }
+@keyframes subtitle-in { from { opacity: 0; } to { opacity: 1; } }
+@media (max-width: 700px) { .subtitle { white-space: normal; font-size: 14px; bottom: 150px; max-width: 86vw; } }

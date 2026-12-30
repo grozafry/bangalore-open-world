@@ -1,0 +1,2022 @@
+{
+ "kinds": {
+  "fixed": 0,
+  "paint": 1,
+  "glass": 2,
+  "head": 3,
+  "tail": 4,
+  "turn": 5
+ },
+ "vehicles": [
+  {
+   "id": "wagonr",
+   "type": "hatch",
+   "file": "wagonr.glb",
+   "bytes": 616828,
+   "length": 3.6,
+   "width": 1.714,
+   "height": 1.687,
+   "wheelbase": 2.381,
+   "track": 1.267,
+   "wheels": [
+    {
+     "x": -0.632,
+     "y": 0.293,
+     "z": -1.059,
+     "r": 0.293,
+     "w": 0.199,
+     "front": true
+    },
+    {
+     "x": 0.633,
+     "y": 0.293,
+     "z": -1.059,
+     "r": 0.293,
+     "w": 0.199,
+     "front": true
+    },
+    {
+     "x": -0.632,
+     "y": 0.293,
+     "z": 1.322,
+     "r": 0.293,
+     "w": 0.199,
+     "front": false
+    },
+    {
+     "x": 0.633,
+     "y": 0.293,
+     "z": 1.322,
+     "r": 0.293,
+     "w": 0.199,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.377,
+    0.456,
+    0.036
+   ],
+   "door": [
+    1.207,
+    0,
+    -0.264
+   ],
+   "paint": [
+    "primary"
+   ],
+   "colours": [
+    [
+     0.61,
+     0.48,
+     0.28
+    ],
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.68,
+     0.7,
+     0.72
+    ],
+    [
+     0.68,
+     0.7,
+     0.72
+    ],
+    [
+     0.62,
+     0.06,
+     0.05
+    ],
+    [
+     0.36,
+     0.37,
+     0.39
+    ],
+    [
+     0.1,
+     0.22,
+     0.5
+    ]
+   ],
+   "tris": {
+    "near": 25991,
+    "far": 3622,
+    "wheel": 1202
+   },
+   "sourceTris": 72729,
+   "credit": {
+    "title": "2013 Suzuki WagonR",
+    "author": "BHP3D",
+    "authorUrl": "https://sketchfab.com/BHP3D",
+    "url": "https://sketchfab.com/3d-models/2013-suzuki-wagonr-71112627f42342099ff95b59e7532663",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "alto_k10",
+   "type": "hatch",
+   "file": "alto_k10.glb",
+   "bytes": 275040,
+   "length": 3.55,
+   "width": 1.837,
+   "height": 1.491,
+   "wheelbase": 2.366,
+   "track": 1.328,
+   "wheels": [
+    {
+     "x": -0.664,
+     "y": 0.273,
+     "z": -1.091,
+     "r": 0.273,
+     "w": 0.153,
+     "front": true
+    },
+    {
+     "x": 0.662,
+     "y": 0.273,
+     "z": -1.091,
+     "r": 0.273,
+     "w": 0.153,
+     "front": true
+    },
+    {
+     "x": -0.664,
+     "y": 0.306,
+     "z": 1.276,
+     "r": 0.273,
+     "w": 0.153,
+     "front": false
+    },
+    {
+     "x": 0.662,
+     "y": 0.306,
+     "z": 1.276,
+     "r": 0.273,
+     "w": 0.153,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.404,
+    0.42,
+    -0.002
+   ],
+   "door": [
+    1.269,
+    0,
+    -0.302
+   ],
+   "paint": [
+    "primary"
+   ],
+   "colours": [
+    [
+     0.78,
+     0.13,
+     0.03
+    ],
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.68,
+     0.7,
+     0.72
+    ],
+    [
+     0.68,
+     0.7,
+     0.72
+    ],
+    [
+     0.62,
+     0.06,
+     0.05
+    ],
+    [
+     0.36,
+     0.37,
+     0.39
+    ],
+    [
+     0.1,
+     0.22,
+     0.5
+    ]
+   ],
+   "tris": {
+    "near": 25717,
+    "far": 3444,
+    "wheel": 1044
+   },
+   "sourceTris": 604350,
+   "credit": {
+    "title": "2016 Maruti Suzuki Alto K10",
+    "author": "BHP3D",
+    "authorUrl": "https://sketchfab.com/BHP3D",
+    "url": "https://sketchfab.com/3d-models/2016-maruti-suzuki-alto-k10-e45dbd5e86df4090abf1651e74447e1f",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "maruti_800",
+   "type": "hatch",
+   "file": "maruti_800.glb",
+   "bytes": 254732,
+   "length": 3.34,
+   "width": 1.637,
+   "height": 1.393,
+   "wheelbase": 2.171,
+   "track": 1.172,
+   "wheels": [
+    {
+     "x": -0.584,
+     "y": 0.246,
+     "z": -1.099,
+     "r": 0.246,
+     "w": 0.198,
+     "front": true
+    },
+    {
+     "x": 0.586,
+     "y": 0.246,
+     "z": -1.099,
+     "r": 0.246,
+     "w": 0.198,
+     "front": true
+    },
+    {
+     "x": -0.584,
+     "y": 0.246,
+     "z": 1.072,
+     "r": 0.246,
+     "w": 0.198,
+     "front": false
+    },
+    {
+     "x": 0.586,
+     "y": 0.246,
+     "z": 1.071,
+     "r": 0.246,
+     "w": 0.198,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.36,
+    0.42,
+    -0.101
+   ],
+   "door": [
+    1.169,
+    0,
+    -0.401
+   ],
+   "paint": [
+    "primary.001"
+   ],
+   "colours": [
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.62,
+     0.06,
+     0.05
+    ],
+    [
+     0.1,
+     0.22,
+     0.5
+    ],
+    [
+     0.68,
+     0.7,
+     0.72
+    ],
+    [
+     0.18,
+     0.01,
+     0.01
+    ]
+   ],
+   "tris": {
+    "near": 25810,
+    "far": 3280,
+    "wheel": 953
+   },
+   "sourceTris": 696410,
+   "credit": {
+    "title": "Maruti 800 AC",
+    "author": "BHP3D",
+    "authorUrl": "https://sketchfab.com/BHP3D",
+    "url": "https://sketchfab.com/3d-models/maruti-800-ac-adcc7ff83891422d9f3dcaf55debc073",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "pack_hatch_1",
+   "type": "hatch",
+   "file": "pack_hatch_1.glb",
+   "bytes": 97852,
+   "length": 3.1,
+   "width": 1.74,
+   "height": 1.666,
+   "wheelbase": 2.209,
+   "track": 1.266,
+   "wheels": [
+    {
+     "x": -0.633,
+     "y": 0.273,
+     "z": -1.061,
+     "r": 0.271,
+     "w": 0.187,
+     "front": true
+    },
+    {
+     "x": 0.633,
+     "y": 0.277,
+     "z": -1.063,
+     "r": 0.271,
+     "w": 0.187,
+     "front": true
+    },
+    {
+     "x": -0.631,
+     "y": 0.271,
+     "z": 1.146,
+     "r": 0.271,
+     "w": 0.187,
+     "front": false
+    },
+    {
+     "x": 0.631,
+     "y": 0.273,
+     "z": 1.145,
+     "r": 0.271,
+     "w": 0.187,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.383,
+    0.45,
+    -0.047
+   ],
+   "door": [
+    1.22,
+    0,
+    -0.347
+   ],
+   "paint": [],
+   "colours": null,
+   "tris": {
+    "near": 682,
+    "far": 874,
+    "wheel": 44
+   },
+   "sourceTris": 858,
+   "credit": {
+    "title": "Bus Simulator India - Traffic Cars",
+    "author": "Villanueva-Jonatan-32621",
+    "authorUrl": "https://sketchfab.com/vj32621",
+    "url": "https://sketchfab.com/3d-models/bus-simulator-india-traffic-cars-a0c72a6277bf4301bb3e5db4ccb194b6",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "pack_hatch_2",
+   "type": "hatch",
+   "file": "pack_hatch_2.glb",
+   "bytes": 97484,
+   "length": 3.6,
+   "width": 1.941,
+   "height": 1.743,
+   "wheelbase": 2.534,
+   "track": 1.358,
+   "wheels": [
+    {
+     "x": -0.667,
+     "y": 0.326,
+     "z": -1.211,
+     "r": 0.324,
+     "w": 0.224,
+     "front": true
+    },
+    {
+     "x": 0.67,
+     "y": 0.331,
+     "z": -1.213,
+     "r": 0.324,
+     "w": 0.224,
+     "front": true
+    },
+    {
+     "x": -0.679,
+     "y": 0.324,
+     "z": 1.321,
+     "r": 0.324,
+     "w": 0.224,
+     "front": false
+    },
+    {
+     "x": 0.672,
+     "y": 0.329,
+     "z": 1.321,
+     "r": 0.324,
+     "w": 0.224,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.427,
+    0.471,
+    -0.047
+   ],
+   "door": [
+    1.32,
+    0,
+    -0.347
+   ],
+   "paint": [],
+   "colours": null,
+   "tris": {
+    "near": 690,
+    "far": 882,
+    "wheel": 44
+   },
+   "sourceTris": 866,
+   "credit": {
+    "title": "Bus Simulator India - Traffic Cars",
+    "author": "Villanueva-Jonatan-32621",
+    "authorUrl": "https://sketchfab.com/vj32621",
+    "url": "https://sketchfab.com/3d-models/bus-simulator-india-traffic-cars-a0c72a6277bf4301bb3e5db4ccb194b6",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "pack_hatch_3",
+   "type": "hatch",
+   "file": "pack_hatch_3.glb",
+   "bytes": 97160,
+   "length": 3.8,
+   "width": 1.848,
+   "height": 1.586,
+   "wheelbase": 2.414,
+   "track": 1.508,
+   "wheels": [
+    {
+     "x": -0.748,
+     "y": 0.333,
+     "z": -1.122,
+     "r": 0.333,
+     "w": 0.23,
+     "front": true
+    },
+    {
+     "x": 0.748,
+     "y": 0.333,
+     "z": -1.123,
+     "r": 0.333,
+     "w": 0.23,
+     "front": true
+    },
+    {
+     "x": -0.753,
+     "y": 0.333,
+     "z": 1.29,
+     "r": 0.333,
+     "w": 0.23,
+     "front": false
+    },
+    {
+     "x": 0.754,
+     "y": 0.333,
+     "z": 1.289,
+     "r": 0.333,
+     "w": 0.23,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.407,
+    0.428,
+    -0.013
+   ],
+   "door": [
+    1.274,
+    0,
+    -0.313
+   ],
+   "paint": [],
+   "colours": null,
+   "tris": {
+    "near": 700,
+    "far": 892,
+    "wheel": 44
+   },
+   "sourceTris": 876,
+   "credit": {
+    "title": "Bus Simulator India - Traffic Cars",
+    "author": "Villanueva-Jonatan-32621",
+    "authorUrl": "https://sketchfab.com/vj32621",
+    "url": "https://sketchfab.com/3d-models/bus-simulator-india-traffic-cars-a0c72a6277bf4301bb3e5db4ccb194b6",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "dzire",
+   "type": "sedan",
+   "file": "dzire.glb",
+   "bytes": 737956,
+   "length": 3.99,
+   "width": 1.845,
+   "height": 1.607,
+   "wheelbase": 2.453,
+   "track": 1.534,
+   "wheels": [
+    {
+     "x": -0.765,
+     "y": 0.317,
+     "z": -1.212,
+     "r": 0.317,
+     "w": 0.193,
+     "front": true
+    },
+    {
+     "x": 0.767,
+     "y": 0.317,
+     "z": -1.212,
+     "r": 0.317,
+     "w": 0.193,
+     "front": true
+    },
+    {
+     "x": -0.765,
+     "y": 0.327,
+     "z": 1.241,
+     "r": 0.317,
+     "w": 0.193,
+     "front": false
+    },
+    {
+     "x": 0.767,
+     "y": 0.327,
+     "z": 1.241,
+     "r": 0.317,
+     "w": 0.193,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.406,
+    0.434,
+    -0.084
+   ],
+   "door": [
+    1.273,
+    0,
+    -0.384
+   ],
+   "paint": [
+    "chassis.4",
+    "primary"
+   ],
+   "colours": [
+    [
+     0.04,
+     0.06,
+     0.12
+    ],
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.68,
+     0.7,
+     0.72
+    ],
+    [
+     0.68,
+     0.7,
+     0.72
+    ],
+    [
+     0.62,
+     0.06,
+     0.05
+    ],
+    [
+     0.36,
+     0.37,
+     0.39
+    ],
+    [
+     0.1,
+     0.22,
+     0.5
+    ]
+   ],
+   "tris": {
+    "near": 44943,
+    "far": 2229,
+    "wheel": 1573
+   },
+   "sourceTris": 1474666,
+   "credit": {
+    "title": "2022 Maruti Suzuki Swift Dzire",
+    "author": "BHP3D",
+    "authorUrl": "https://sketchfab.com/BHP3D",
+    "url": "https://sketchfab.com/3d-models/2022-maruti-suzuki-swift-dzire-95451c00cb2d48778f67d798167e7237",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "pack_sedan_1",
+   "type": "sedan",
+   "file": "pack_sedan_1.glb",
+   "bytes": 101152,
+   "length": 4,
+   "width": 1.912,
+   "height": 1.554,
+   "wheelbase": 2.444,
+   "track": 1.413,
+   "wheels": [
+    {
+     "x": -0.707,
+     "y": 0.345,
+     "z": -1.177,
+     "r": 0.343,
+     "w": 0.237,
+     "front": true
+    },
+    {
+     "x": 0.703,
+     "y": 0.345,
+     "z": -1.181,
+     "r": 0.343,
+     "w": 0.237,
+     "front": true
+    },
+    {
+     "x": -0.705,
+     "y": 0.343,
+     "z": 1.262,
+     "r": 0.343,
+     "w": 0.237,
+     "front": false
+    },
+    {
+     "x": 0.703,
+     "y": 0.343,
+     "z": 1.26,
+     "r": 0.343,
+     "w": 0.237,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.421,
+    0.42,
+    -0.057
+   ],
+   "door": [
+    1.306,
+    0,
+    -0.357
+   ],
+   "paint": [],
+   "colours": null,
+   "tris": {
+    "near": 696,
+    "far": 888,
+    "wheel": 44
+   },
+   "sourceTris": 872,
+   "credit": {
+    "title": "Bus Simulator India - Traffic Cars",
+    "author": "Villanueva-Jonatan-32621",
+    "authorUrl": "https://sketchfab.com/vj32621",
+    "url": "https://sketchfab.com/3d-models/bus-simulator-india-traffic-cars-a0c72a6277bf4301bb3e5db4ccb194b6",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "pack_sedan_2",
+   "type": "sedan",
+   "file": "pack_sedan_2.glb",
+   "bytes": 92364,
+   "length": 4.4,
+   "width": 1.867,
+   "height": 1.291,
+   "wheelbase": 2.555,
+   "track": 1.43,
+   "wheels": [
+    {
+     "x": -0.714,
+     "y": 0.299,
+     "z": -1.434,
+     "r": 0.298,
+     "w": 0.206,
+     "front": true
+    },
+    {
+     "x": 0.715,
+     "y": 0.3,
+     "z": -1.434,
+     "r": 0.298,
+     "w": 0.206,
+     "front": true
+    },
+    {
+     "x": -0.715,
+     "y": 0.3,
+     "z": 1.121,
+     "r": 0.298,
+     "w": 0.206,
+     "front": false
+    },
+    {
+     "x": 0.715,
+     "y": 0.298,
+     "z": 1.12,
+     "r": 0.298,
+     "w": 0.206,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.411,
+    0.42,
+    -0.259
+   ],
+   "door": [
+    1.284,
+    0,
+    -0.559
+   ],
+   "paint": [],
+   "colours": null,
+   "tris": {
+    "near": 718,
+    "far": 910,
+    "wheel": 44
+   },
+   "sourceTris": 894,
+   "credit": {
+    "title": "Bus Simulator India - Traffic Cars",
+    "author": "Villanueva-Jonatan-32621",
+    "authorUrl": "https://sketchfab.com/vj32621",
+    "url": "https://sketchfab.com/3d-models/bus-simulator-india-traffic-cars-a0c72a6277bf4301bb3e5db4ccb194b6",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "pack_sedan_3",
+   "type": "sedan",
+   "file": "pack_sedan_3.glb",
+   "bytes": 91320,
+   "length": 4.6,
+   "width": 1.92,
+   "height": 1.414,
+   "wheelbase": 2.701,
+   "track": 1.461,
+   "wheels": [
+    {
+     "x": -0.729,
+     "y": 0.334,
+     "z": -1.386,
+     "r": 0.334,
+     "w": 0.231,
+     "front": true
+    },
+    {
+     "x": 0.729,
+     "y": 0.334,
+     "z": -1.386,
+     "r": 0.334,
+     "w": 0.231,
+     "front": true
+    },
+    {
+     "x": -0.728,
+     "y": 0.336,
+     "z": 1.315,
+     "r": 0.334,
+     "w": 0.231,
+     "front": false
+    },
+    {
+     "x": 0.731,
+     "y": 0.336,
+     "z": 1.315,
+     "r": 0.334,
+     "w": 0.231,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.422,
+    0.42,
+    -0.186
+   ],
+   "door": [
+    1.31,
+    0,
+    -0.486
+   ],
+   "paint": [],
+   "colours": null,
+   "tris": {
+    "near": 712,
+    "far": 904,
+    "wheel": 44
+   },
+   "sourceTris": 888,
+   "credit": {
+    "title": "Bus Simulator India - Traffic Cars",
+    "author": "Villanueva-Jonatan-32621",
+    "authorUrl": "https://sketchfab.com/vj32621",
+    "url": "https://sketchfab.com/3d-models/bus-simulator-india-traffic-cars-a0c72a6277bf4301bb3e5db4ccb194b6",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "fortuner",
+   "type": "suv",
+   "file": "fortuner.glb",
+   "bytes": 569380,
+   "length": 4.8,
+   "width": 2.22,
+   "height": 2.039,
+   "wheelbase": 2.809,
+   "track": 1.642,
+   "wheels": [
+    {
+     "x": -0.782,
+     "y": 0.404,
+     "z": -1.474,
+     "r": 0.397,
+     "w": 0.282,
+     "front": true
+    },
+    {
+     "x": 0.782,
+     "y": 0.404,
+     "z": -1.474,
+     "r": 0.397,
+     "w": 0.282,
+     "front": true
+    },
+    {
+     "x": -0.821,
+     "y": 0.397,
+     "z": 1.335,
+     "r": 0.397,
+     "w": 0.282,
+     "front": false
+    },
+    {
+     "x": 0.81,
+     "y": 0.397,
+     "z": 1.335,
+     "r": 0.397,
+     "w": 0.282,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.488,
+    0.551,
+    -0.274
+   ],
+   "door": [
+    1.46,
+    0,
+    -0.574
+   ],
+   "paint": [
+    "primary.002"
+   ],
+   "colours": [
+    [
+     0.22,
+     0.24,
+     0.24
+    ],
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.68,
+     0.7,
+     0.72
+    ],
+    [
+     0.06,
+     0.06,
+     0.07
+    ],
+    [
+     0.4,
+     0.28,
+     0.16
+    ]
+   ],
+   "tris": {
+    "near": 30369,
+    "far": 4014,
+    "wheel": 1199
+   },
+   "sourceTris": 378263,
+   "credit": {
+    "title": "2015 Toyota Fortuner",
+    "author": "BHP3D",
+    "authorUrl": "https://sketchfab.com/BHP3D",
+    "url": "https://sketchfab.com/3d-models/2015-toyota-fortuner-663a6ab1ca4248acb3d0468cb23ad52b",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "innova",
+   "type": "suv",
+   "file": "innova.glb",
+   "bytes": 323264,
+   "length": 4.58,
+   "width": 1.937,
+   "height": 1.745,
+   "wheelbase": 2.796,
+   "track": 1.533,
+   "wheels": [
+    {
+     "x": -0.766,
+     "y": 0.324,
+     "z": -1.474,
+     "r": 0.324,
+     "w": 0.201,
+     "front": true
+    },
+    {
+     "x": 0.766,
+     "y": 0.324,
+     "z": -1.474,
+     "r": 0.324,
+     "w": 0.201,
+     "front": true
+    },
+    {
+     "x": -0.766,
+     "y": 0.324,
+     "z": 1.322,
+     "r": 0.324,
+     "w": 0.201,
+     "front": false
+    },
+    {
+     "x": 0.766,
+     "y": 0.324,
+     "z": 1.322,
+     "r": 0.324,
+     "w": 0.201,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.426,
+    0.471,
+    -0.274
+   ],
+   "door": [
+    1.318,
+    0,
+    -0.574
+   ],
+   "paint": [
+    "pAINT"
+   ],
+   "colours": [
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.68,
+     0.7,
+     0.72
+    ],
+    [
+     0.36,
+     0.37,
+     0.39
+    ],
+    [
+     0.06,
+     0.06,
+     0.07
+    ],
+    [
+     0.5,
+     0.42,
+     0.3
+    ]
+   ],
+   "tris": {
+    "near": 29623,
+    "far": 3838,
+    "wheel": 994
+   },
+   "sourceTris": 214486,
+   "credit": {
+    "title": "2013 - 2015 Toyota Kijang Innova 2.5 V [KUN40R]",
+    "author": "untitled.vvti",
+    "authorUrl": "https://sketchfab.com/iwak.rebus",
+    "url": "https://sketchfab.com/3d-models/2013-2015-toyota-kijang-innova-25-v-kun40r-43a8142b29d542de817e9f64f5ec1846",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "scorpio",
+   "type": "suv",
+   "file": "scorpio.glb",
+   "bytes": 578636,
+   "length": 4.46,
+   "width": 2.114,
+   "height": 1.837,
+   "wheelbase": 2.781,
+   "track": 1.751,
+   "wheels": [
+    {
+     "x": -0.756,
+     "y": 0.362,
+     "z": -1.519,
+     "r": 0.362,
+     "w": 0.313,
+     "front": true
+    },
+    {
+     "x": 0.83,
+     "y": 0.364,
+     "z": -1.448,
+     "r": 0.361,
+     "w": 0.313,
+     "front": true
+    },
+    {
+     "x": -0.875,
+     "y": 0.364,
+     "z": 1.194,
+     "r": 0.361,
+     "w": 0.313,
+     "front": false
+    },
+    {
+     "x": 0.709,
+     "y": 0.364,
+     "z": 1.263,
+     "r": 0.361,
+     "w": 0.313,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.465,
+    0.496,
+    -0.319
+   ],
+   "door": [
+    1.407,
+    0,
+    -0.619
+   ],
+   "paint": [
+    "Body_d2"
+   ],
+   "colours": [
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.68,
+     0.7,
+     0.72
+    ],
+    [
+     0.06,
+     0.06,
+     0.07
+    ],
+    [
+     0.62,
+     0.06,
+     0.05
+    ],
+    [
+     0.25,
+     0.27,
+     0.27
+    ]
+   ],
+   "tris": {
+    "near": 30000,
+    "far": 4149,
+    "wheel": 1200
+   },
+   "sourceTris": 76205,
+   "credit": {
+    "title": "Mahindra Scorpio",
+    "author": "r34maxpro",
+    "authorUrl": "https://sketchfab.com/unitygtt34",
+    "url": "https://sketchfab.com/3d-models/mahindra-scorpio-027c4f62a76e402c8540e3e7670b583e",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "pack_suv_1",
+   "type": "suv",
+   "file": "pack_suv_1.glb",
+   "bytes": 100836,
+   "length": 4.65,
+   "width": 2.332,
+   "height": 2.029,
+   "wheelbase": 2.843,
+   "track": 1.61,
+   "wheels": [
+    {
+     "x": -0.805,
+     "y": 0.411,
+     "z": -1.502,
+     "r": 0.407,
+     "w": 0.281,
+     "front": true
+    },
+    {
+     "x": 0.8,
+     "y": 0.411,
+     "z": -1.501,
+     "r": 0.407,
+     "w": 0.281,
+     "front": true
+    },
+    {
+     "x": -0.805,
+     "y": 0.409,
+     "z": 1.34,
+     "r": 0.407,
+     "w": 0.281,
+     "front": false
+    },
+    {
+     "x": 0.798,
+     "y": 0.407,
+     "z": 1.341,
+     "r": 0.407,
+     "w": 0.281,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.513,
+    0.548,
+    -0.302
+   ],
+   "door": [
+    1.516,
+    0,
+    -0.602
+   ],
+   "paint": [],
+   "colours": null,
+   "tris": {
+    "near": 697,
+    "far": 889,
+    "wheel": 44
+   },
+   "sourceTris": 873,
+   "credit": {
+    "title": "Bus Simulator India - Traffic Cars",
+    "author": "Villanueva-Jonatan-32621",
+    "authorUrl": "https://sketchfab.com/vj32621",
+    "url": "https://sketchfab.com/3d-models/bus-simulator-india-traffic-cars-a0c72a6277bf4301bb3e5db4ccb194b6",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "pack_suv_2",
+   "type": "suv",
+   "file": "pack_suv_2.glb",
+   "bytes": 98056,
+   "length": 4.2,
+   "width": 1.963,
+   "height": 1.759,
+   "wheelbase": 2.57,
+   "track": 1.432,
+   "wheels": [
+    {
+     "x": -0.716,
+     "y": 0.35,
+     "z": -1.459,
+     "r": 0.347,
+     "w": 0.24,
+     "front": true
+    },
+    {
+     "x": 0.716,
+     "y": 0.348,
+     "z": -1.462,
+     "r": 0.347,
+     "w": 0.24,
+     "front": true
+    },
+    {
+     "x": -0.713,
+     "y": 0.348,
+     "z": 1.107,
+     "r": 0.347,
+     "w": 0.24,
+     "front": false
+    },
+    {
+     "x": 0.715,
+     "y": 0.347,
+     "z": 1.106,
+     "r": 0.347,
+     "w": 0.24,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.432,
+    0.475,
+    -0.28
+   ],
+   "door": [
+    1.331,
+    0,
+    -0.58
+   ],
+   "paint": [],
+   "colours": null,
+   "tris": {
+    "near": 698,
+    "far": 890,
+    "wheel": 44
+   },
+   "sourceTris": 874,
+   "credit": {
+    "title": "Bus Simulator India - Traffic Cars",
+    "author": "Villanueva-Jonatan-32621",
+    "authorUrl": "https://sketchfab.com/vj32621",
+    "url": "https://sketchfab.com/3d-models/bus-simulator-india-traffic-cars-a0c72a6277bf4301bb3e5db4ccb194b6",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "pack_suv_3",
+   "type": "suv",
+   "file": "pack_suv_3.glb",
+   "bytes": 97640,
+   "length": 4,
+   "width": 2.008,
+   "height": 1.565,
+   "wheelbase": 2.412,
+   "track": 1.491,
+   "wheels": [
+    {
+     "x": -0.743,
+     "y": 0.329,
+     "z": -1.164,
+     "r": 0.328,
+     "w": 0.227,
+     "front": true
+    },
+    {
+     "x": 0.745,
+     "y": 0.33,
+     "z": -1.163,
+     "r": 0.328,
+     "w": 0.227,
+     "front": true
+    },
+    {
+     "x": -0.744,
+     "y": 0.328,
+     "z": 1.248,
+     "r": 0.328,
+     "w": 0.227,
+     "front": false
+    },
+    {
+     "x": 0.744,
+     "y": 0.33,
+     "z": 1.248,
+     "r": 0.328,
+     "w": 0.227,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.442,
+    0.423,
+    -0.054
+   ],
+   "door": [
+    1.354,
+    0,
+    -0.354
+   ],
+   "paint": [],
+   "colours": null,
+   "tris": {
+    "near": 684,
+    "far": 876,
+    "wheel": 44
+   },
+   "sourceTris": 860,
+   "credit": {
+    "title": "Bus Simulator India - Traffic Cars",
+    "author": "Villanueva-Jonatan-32621",
+    "authorUrl": "https://sketchfab.com/vj32621",
+    "url": "https://sketchfab.com/3d-models/bus-simulator-india-traffic-cars-a0c72a6277bf4301bb3e5db4ccb194b6",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "auto_tuktuk",
+   "type": "auto",
+   "file": "auto_tuktuk.glb",
+   "bytes": 306896,
+   "length": 2.65,
+   "width": 1.377,
+   "height": 1.752,
+   "wheelbase": 1.82,
+   "track": 1.088,
+   "wheels": [
+    {
+     "x": 0.003,
+     "y": 0.22,
+     "z": -1.099,
+     "r": 0.22,
+     "w": 0.117,
+     "front": true
+    },
+    {
+     "x": -0.543,
+     "y": 0.22,
+     "z": 0.708,
+     "r": 0.22,
+     "w": 0.118,
+     "front": false
+    },
+    {
+     "x": 0.544,
+     "y": 0.22,
+     "z": 0.721,
+     "r": 0.22,
+     "w": 0.125,
+     "front": false
+    }
+   ],
+   "seat": [
+    0,
+    0.6,
+    -0.149
+   ],
+   "door": [
+    0.988,
+    0,
+    -0.149
+   ],
+   "paint": [],
+   "colours": null,
+   "tris": {
+    "near": 7560,
+    "far": 1691,
+    "wheel": 210
+   },
+   "sourceTris": 8128,
+   "credit": {
+    "title": "Autorikshaw - Indian Tuk Tuk",
+    "author": "bhagathartworks",
+    "authorUrl": "https://sketchfab.com/bhagathartworks",
+    "url": "https://sketchfab.com/3d-models/autorikshaw-indian-tuk-tuk-5775d012693741008acff9dad410e92d",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "pack_auto",
+   "type": "auto",
+   "file": "pack_auto.glb",
+   "bytes": 166444,
+   "length": 2.65,
+   "width": 1.154,
+   "height": 1.858,
+   "wheelbase": 2.02,
+   "track": 0.93,
+   "wheels": [
+    {
+     "x": 0,
+     "y": 0.213,
+     "z": -1.112,
+     "r": 0.213,
+     "w": 0.109,
+     "front": true
+    },
+    {
+     "x": -0.464,
+     "y": 0.213,
+     "z": 0.908,
+     "r": 0.213,
+     "w": 0.109,
+     "front": false
+    },
+    {
+     "x": 0.465,
+     "y": 0.213,
+     "z": 0.908,
+     "r": 0.213,
+     "w": 0.109,
+     "front": false
+    }
+   ],
+   "seat": [
+    0,
+    0.6,
+    -0.162
+   ],
+   "door": [
+    0.877,
+    0,
+    -0.162
+   ],
+   "paint": [],
+   "colours": null,
+   "tris": {
+    "near": 2418,
+    "far": 1795,
+    "wheel": 36
+   },
+   "sourceTris": 2526,
+   "credit": {
+    "title": "Bus Simulator India - Traffic Cars",
+    "author": "Villanueva-Jonatan-32621",
+    "authorUrl": "https://sketchfab.com/vj32621",
+    "url": "https://sketchfab.com/3d-models/bus-simulator-india-traffic-cars-a0c72a6277bf4301bb3e5db4ccb194b6",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "pulsar",
+   "type": "bike",
+   "file": "pulsar.glb",
+   "bytes": 366956,
+   "length": 2,
+   "width": 0.955,
+   "height": 1.287,
+   "wheelbase": 1.342,
+   "track": 0.001,
+   "wheels": [
+    {
+     "x": -0.001,
+     "y": 0.3,
+     "z": -0.698,
+     "r": 0.3,
+     "w": 0.086,
+     "front": true
+    },
+    {
+     "x": -0.001,
+     "y": 0.3,
+     "z": 0.644,
+     "r": 0.3,
+     "w": 0.086,
+     "front": false
+    }
+   ],
+   "seat": [
+    0,
+    0.901,
+    0.187
+   ],
+   "door": [
+    0.6,
+    0,
+    0.087
+   ],
+   "paint": [],
+   "colours": null,
+   "tris": {
+    "near": 14990,
+    "far": 1404,
+    "wheel": 1508
+   },
+   "sourceTris": 24382,
+   "credit": {
+    "title": "pulsar 135 ls",
+    "author": "e-restrepo1114",
+    "authorUrl": "https://sketchfab.com/EmanuelRestrepoVelez",
+    "url": "https://sketchfab.com/3d-models/pulsar-135-ls-36d04d99171e4d59b540c25d8650dbd5",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "scooter_activa",
+   "type": "scooter",
+   "file": "scooter_activa.glb",
+   "bytes": 286388,
+   "length": 1.83,
+   "width": 0.813,
+   "height": 1.158,
+   "wheelbase": 1.235,
+   "track": 0.064,
+   "wheels": [
+    {
+     "x": 0.017,
+     "y": 0.22,
+     "z": -0.657,
+     "r": 0.22,
+     "w": 0.093,
+     "front": true
+    },
+    {
+     "x": -0.032,
+     "y": 0.185,
+     "z": 0.578,
+     "r": 0.185,
+     "w": 0.081,
+     "front": false
+    }
+   ],
+   "seat": [
+    0,
+    0.741,
+    0.158
+   ],
+   "door": [
+    0.6,
+    0,
+    0.058
+   ],
+   "paint": [],
+   "colours": [
+    [
+     0.06,
+     0.06,
+     0.07
+    ],
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.36,
+     0.37,
+     0.39
+    ],
+    [
+     0.62,
+     0.06,
+     0.05
+    ],
+    [
+     0.68,
+     0.7,
+     0.72
+    ],
+    [
+     0.1,
+     0.22,
+     0.5
+    ],
+    [
+     0.45,
+     0.06,
+     0.08
+    ],
+    [
+     0.15,
+     0.3,
+     0.32
+    ]
+   ],
+   "tris": {
+    "near": 12591,
+    "far": 1999,
+    "wheel": 1500
+   },
+   "sourceTris": 15000,
+   "credit": {
+    "title": "Activa scooty 3d model fts",
+    "author": "Sunny khude 3d model",
+    "authorUrl": "https://sketchfab.com/sunnykhude",
+    "url": "https://sketchfab.com/3d-models/activa-scooty-3d-model-fts-de84863d474d4276ae52ff9ab72337bb",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "mini_truck",
+   "type": "truck",
+   "file": "mini_truck.glb",
+   "bytes": 252576,
+   "length": 3.8,
+   "width": 1.954,
+   "height": 2.006,
+   "wheelbase": 2.392,
+   "track": 0.891,
+   "wheels": [
+    {
+     "x": -0.437,
+     "y": 0.306,
+     "z": -1.411,
+     "r": 0.306,
+     "w": 0.27,
+     "front": true
+    },
+    {
+     "x": 0.44,
+     "y": 0.306,
+     "z": -1.416,
+     "r": 0.306,
+     "w": 0.27,
+     "front": true
+    },
+    {
+     "x": -0.434,
+     "y": 0.309,
+     "z": 0.977,
+     "r": 0.306,
+     "w": 0.27,
+     "front": false
+    },
+    {
+     "x": 0.445,
+     "y": 0.309,
+     "z": 0.973,
+     "r": 0.306,
+     "w": 0.27,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.469,
+    0.95,
+    -1.266
+   ],
+   "door": [
+    1.327,
+    0,
+    -1.566
+   ],
+   "paint": [
+    "carroceria.004"
+   ],
+   "colours": [
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.92,
+     0.92,
+     0.9
+    ],
+    [
+     0.15,
+     0.3,
+     0.6
+    ],
+    [
+     0.62,
+     0.06,
+     0.05
+    ],
+    [
+     0.68,
+     0.7,
+     0.72
+    ]
+   ],
+   "tris": {
+    "near": 21999,
+    "far": 2954,
+    "wheel": 900
+   },
+   "sourceTris": 153449,
+   "credit": {
+    "title": "Mini-Truck",
+    "author": "ROY",
+    "authorUrl": "https://sketchfab.com/roy.3dartist",
+    "url": "https://sketchfab.com/3d-models/mini-truck-71e499219de548a7a1be74c237b6a2fb",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "city_bus",
+   "type": "bus",
+   "file": "city_bus.glb",
+   "bytes": 840400,
+   "length": 11.5,
+   "width": 2.866,
+   "height": 3.06,
+   "wheelbase": 5.66,
+   "track": 2.125,
+   "wheels": [
+    {
+     "x": -1.003,
+     "y": 0.51,
+     "z": -3.238,
+     "r": 0.51,
+     "w": 0.315,
+     "front": true
+    },
+    {
+     "x": 1.062,
+     "y": 0.51,
+     "z": -3.237,
+     "r": 0.51,
+     "w": 0.315,
+     "front": true
+    },
+    {
+     "x": -0.887,
+     "y": 0.522,
+     "z": 2.423,
+     "r": 0.51,
+     "w": 0.61,
+     "front": false
+    },
+    {
+     "x": 0.946,
+     "y": 0.522,
+     "z": 2.423,
+     "r": 0.51,
+     "w": 0.608,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.86,
+    1.35,
+    -4.7
+   ],
+   "door": [
+    1.783,
+    0,
+    -5
+   ],
+   "paint": [
+    "material"
+   ],
+   "colours": [
+    [
+     0.91,
+     0.73,
+     0.45
+    ],
+    [
+     0.86,
+     0.86,
+     0.84
+    ],
+    [
+     0.25,
+     0.45,
+     0.75
+    ]
+   ],
+   "twoSided": true,
+   "tris": {
+    "near": 40776,
+    "far": 4942,
+    "wheel": 532
+   },
+   "sourceTris": 50236,
+   "credit": {
+    "title": "Indian  Bus",
+    "author": "Parth",
+    "authorUrl": "https://sketchfab.com/khatriparth",
+    "url": "https://sketchfab.com/3d-models/indian-bus-67b7998f0f3341a8a96655f96adc1a77",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "tata_bus",
+   "type": "bus",
+   "file": "tata_bus.glb",
+   "bytes": 629680,
+   "length": 10.6,
+   "width": 2.451,
+   "height": 2.732,
+   "wheelbase": 6.667,
+   "track": 1.97,
+   "wheels": [
+    {
+     "x": -0.985,
+     "y": 0.411,
+     "z": -3.842,
+     "r": 0.411,
+     "w": 0.311,
+     "front": true
+    },
+    {
+     "x": 0.892,
+     "y": 0.435,
+     "z": -3.854,
+     "r": 0.413,
+     "w": 0.314,
+     "front": true
+    },
+    {
+     "x": -0.675,
+     "y": 0.441,
+     "z": 2.814,
+     "r": 0.411,
+     "w": 0.301,
+     "front": false
+    },
+    {
+     "x": 0.603,
+     "y": 0.441,
+     "z": 2.751,
+     "r": 0.413,
+     "w": 0.321,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.735,
+    1.35,
+    -4.25
+   ],
+   "door": [
+    1.575,
+    0,
+    -4.55
+   ],
+   "paint": [
+    "Material"
+   ],
+   "colours": [
+    [
+     0.2,
+     0.38,
+     0.72
+    ],
+    [
+     0.2,
+     0.38,
+     0.72
+    ],
+    [
+     0.62,
+     0.12,
+     0.1
+    ],
+    [
+     0.12,
+     0.4,
+     0.3
+    ]
+   ],
+   "tris": {
+    "near": 51317,
+    "far": 4169,
+    "wheel": 900
+   },
+   "sourceTris": 139753,
+   "credit": {
+    "title": "Indian TATA bs3 bus",
+    "author": "Sp 3D model creator 😊",
+    "authorUrl": "https://sketchfab.com/sumitkumar9729278729",
+    "url": "https://sketchfab.com/3d-models/indian-tata-bs3-bus-20c2b8aaf70a4fa5a3d209c6b6267430",
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "pack_bus",
+   "type": "bus",
+   "file": "pack_bus.glb",
+   "bytes": 128080,
+   "length": 8.117,
+   "width": 2.55,
+   "height": 3.181,
+   "wheelbase": 4.861,
+   "track": 1.846,
+   "wheels": [
+    {
+     "x": -0.923,
+     "y": 0.457,
+     "z": -2.742,
+     "r": 0.457,
+     "w": 0.247,
+     "front": true
+    },
+    {
+     "x": 0.923,
+     "y": 0.457,
+     "z": -2.742,
+     "r": 0.457,
+     "w": 0.247,
+     "front": true
+    },
+    {
+     "x": -0.769,
+     "y": 0.457,
+     "z": 2.119,
+     "r": 0.457,
+     "w": 0.538,
+     "front": false
+    },
+    {
+     "x": 0.769,
+     "y": 0.457,
+     "z": 2.119,
+     "r": 0.457,
+     "w": 0.538,
+     "front": false
+    }
+   ],
+   "seat": [
+    0.765,
+    1.35,
+    -3.009
+   ],
+   "door": [
+    1.625,
+    0,
+    -3.309
+   ],
+   "paint": [],
+   "colours": null,
+   "tris": {
+    "near": 1184,
+    "far": 1376,
+    "wheel": 44
+   },
+   "sourceTris": 1448,
+   "credit": {
+    "title": "Bus Simulator India - Traffic Cars",
+    "author": "Villanueva-Jonatan-32621",
+    "authorUrl": "https://sketchfab.com/vj32621",
+    "url": "https://sketchfab.com/3d-models/bus-simulator-india-traffic-cars-a0c72a6277bf4301bb3e5db4ccb194b6",
+    "licence": "CC BY 4.0"
+   }
+  }
+ ]
+}

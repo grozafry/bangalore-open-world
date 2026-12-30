@@ -1,0 +1,11 @@
+{
+  "file": "transit_2026-12-05.json",
+  "acquiredAt": "2026-12-05T14:30:00+05:30",
+  "osmBase": "2026-12-05T08:58:53Z",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "bbox": [12.952, 77.626, 12.987, 77.652],
+  "query": "node[highway=bus_stop], nwr[public_transport], nwr[amenity=bus_station], nwr[railway~subway|light_rail|station|platform|stop|subway_entrance], nwr[station=subway], nwr[building=train_station], way[highway~footway|steps|path|pedestrian][bridge], way[highway=steps], node/way[highway=elevator], node/way[footway=crossing] in bbox; recurse down (skeleton); relation[route=bus] in bbox (members only)",
+  "license": "ODbL 1.0 — © OpenStreetMap contributors",
+  "sha256": "c22644cb1d98c92cab8c83e4c7a6a7fb8a1d6b372b799ccb4d05c0c8c6dcb3d7",
+  "immutable": true
+}

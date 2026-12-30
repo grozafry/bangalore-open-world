@@ -1,0 +1,32 @@
+.ch-weapon { position: absolute; right: 18px; top: 52px; display: flex; align-items: center; gap: 10px; padding: 6px 12px; background: rgba(10,10,20,.55); border: 2px solid #f4ecd833; color: #f4ecd8; pointer-events: none; text-shadow: 2px 2px 0 #000; }
+.ch-icon { width: 74px; height: 37px; color: #f4ecd8; filter: drop-shadow(2px 2px 0 #b8432f); }
+.ch-icon.fist { width: 40px; height: 40px; }
+.ch-ammo { display: flex; align-items: baseline; gap: 4px; min-width: 76px; }
+.ch-ammo b { font-size: 28px; color: #ffcf6e; }
+.ch-ammo b.low { color: #ff9a5c; }
+.ch-ammo b.empty { color: #ff5a4e; }
+.ch-ammo small { font-size: 13px; opacity: .75; }
+.ch-reload { font-size: 14px; letter-spacing: 2px; color: #ffcf6e; animation: ch-blink .4s steps(2) infinite; }
+@keyframes ch-blink { 50% { opacity: .25; } }
+
+.ch-cross { position: absolute; left: 50%; top: 50%; width: 0; height: 0; pointer-events: none; }
+.ch-cross i { position: absolute; background: #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.55); transition: transform .06s; }
+.ch-cross .t, .ch-cross .b { width: 2px; height: 8px; left: -1px; }
+.ch-cross .l, .ch-cross .r { width: 8px; height: 2px; top: -1px; }
+.ch-cross .t { top: calc(-8px - var(--gap)); }
+.ch-cross .b { top: var(--gap); }
+.ch-cross .l { left: calc(-8px - var(--gap)); }
+.ch-cross .r { left: var(--gap); }
+.ch-cross .d { width: 2px; height: 2px; left: -1px; top: -1px; }
+.ch-hit, .ch-kill { position: absolute; left: -11px; top: -11px; width: 22px; height: 22px; opacity: 0; animation: ch-mark .22s ease-out; }
+.ch-hit::before, .ch-hit::after, .ch-kill::before, .ch-kill::after { content: ''; position: absolute; left: 10px; top: -2px; width: 2px; height: 26px; background: #fff; transform: rotate(45deg); box-shadow: 0 0 2px #000; }
+.ch-hit::after, .ch-kill::after { transform: rotate(-45deg); }
+.ch-kill { animation-duration: .5s; transform: scale(1.4); }
+.ch-kill::before, .ch-kill::after { background: #ff3b30; }
+@keyframes ch-mark { 0% { opacity: 1; } 70% { opacity: 1; } 100% { opacity: 0; } }
+
+.ch-hp { position: absolute; left: 16px; bottom: 46px; width: 180px; height: 9px; border: 2px solid #f4ecd8; background: rgba(10,10,20,.6); pointer-events: none; box-shadow: 2px 2px 0 #000; }
+.ch-hp div { height: 100%; background: #7fd36a; transition: width .2s; }
+.ch-hp div.low { background: #ff5a4e; }
+.ch-hurt { position: absolute; inset: 0; pointer-events: none; opacity: 0; background: radial-gradient(ellipse at center, transparent 55%, rgba(170,0,0,.55) 100%); animation: ch-hurt .5s ease-out; }
+@keyframes ch-hurt { 0% { opacity: 1; } 100% { opacity: 0; } }

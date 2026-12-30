@@ -1,0 +1,1829 @@
+# Seed registry v0 (spec section 4.5, 80 targets). Not field verified: every entry
+# is pending polygon review and current-location checks. Null = not yet known.
+locations:
+  - location_id: loc_bobs_bar
+    public_name: Bob’s Bar
+    aliases:
+      - Bob’s Bar, Indiranagar
+      - Bobs Bar
+      - Bob's Bar, Indiranagar
+      - Bob's Bar
+    category: Pub/bar
+    subcategory: null
+    required_treatment: H-EXT/H-INT; three-floor interior benchmark
+    exterior_tier: H
+    interior_tier: H
+    scope_status: pending_polygon_review
+    production_priority: 1
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: interior_provisional_greybox
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_toit
+    public_name: Toit Brewpub
+    aliases: []
+    category: Brewpub
+    subcategory: null
+    required_treatment: H-EXT/H-INT; landmark venue
+    exterior_tier: H
+    interior_tier: H
+    scope_status: pending_polygon_review
+    production_priority: 1
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_indiranagar_social
+    public_name: Indiranagar SOCIAL
+    aliases:
+      - Indiranagar Social
+    category: Bar/restaurant
+    subcategory: null
+    required_treatment: H-EXT/H-INT
+    exterior_tier: H
+    interior_tier: H
+    scope_status: pending_polygon_review
+    production_priority: 1
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_vapour
+    public_name: Vapour Pub & Brewery
+    aliases: []
+    category: Brewpub
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Provisional current; verify exact building
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_daffys_brewgarden
+    public_name: Daffy’s Brewgarden
+    aliases:
+      - Daffy's Brewgarden
+    category: Brewpub
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_chin_lung
+    public_name: Chin Lung Brewery
+    aliases:
+      - Chin Lung Brewery, Indiranagar
+    category: Bar/restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_1522_pub
+    public_name: 1522 – The Pub
+    aliases: []
+    category: Pub
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_house_of_commons
+    public_name: House of Commons
+    aliases: []
+    category: Pub/bar
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_reservoire
+    public_name: The Reservoire
+    aliases: []
+    category: Bar/restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_jimis_beer_cafe
+    public_name: Jimi’s Beer Cafe
+    aliases:
+      - Jimi's Beer Cafe
+    category: Pub/bar
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_monkey_bar
+    public_name: Monkey Bar
+    aliases:
+      - Monkey Bar, Indiranagar
+    category: Bar/restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Provisional current; verify exact building
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_big_pitcher
+    public_name: Big Pitcher
+    aliases:
+      - Big Pitcher, Old Airport Road
+    category: Brewpub
+    subcategory: null
+    required_treatment: EDGE, V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: edge
+    production_priority: 2
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Scope-edge and current status verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_woodside_inn
+    public_name: Woodside Inn
+    aliases:
+      - Woodside Inn, Indiranagar
+    category: Bar/restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_porcupine
+    public_name: The Porcupine
+    aliases: []
+    category: Bar/restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_403_forbidden
+    public_name: 403 Forbidden Bar
+    aliases: []
+    category: Bar/restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_dual_room
+    public_name: Dual Room
+    aliases: []
+    category: Bar/restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_smoke_house_deli
+    public_name: Smoke House Deli
+    aliases:
+      - Smoke House Deli, Indiranagar
+    category: Restaurant/café
+    subcategory: null
+    required_treatment: H-EXT/V-INT; garden/rooftop character where current
+    exterior_tier: H
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 1
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_burma_burma
+    public_name: Burma Burma
+    aliases:
+      - Burma Burma, 12th Main
+      - Burma Burma Restaurant & Tea Room
+    category: Restaurant/tea room
+    subcategory: null
+    required_treatment: H-EXT/H-INT
+    exterior_tier: H
+    interior_tier: H
+    scope_status: pending_polygon_review
+    production_priority: 1
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Official location current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_bombay_brasserie
+    public_name: Bombay Brasserie
+    aliases:
+      - Bombay Brasserie, 12th Main
+    category: Restaurant/bar
+    subcategory: null
+    required_treatment: H-EXT/V-INT
+    exterior_tier: H
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 1
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Official location current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_pizza_bakery
+    public_name: The Pizza Bakery
+    aliases: []
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_brik_oven
+    public_name: Brik Oven
+    aliases: []
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_chianti
+    public_name: Chianti
+    aliases:
+      - Chianti, Indiranagar
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_go_native
+    public_name: Go Native
+    aliases:
+      - Go Native, Indiranagar
+    category: Restaurant/store
+    subcategory: null
+    required_treatment: H-EXT/V-INT
+    exterior_tier: H
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 1
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_nasi_and_mee
+    public_name: Nasi and Mee
+    aliases:
+      - Nasi and Mee, Indiranagar
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_baan_phadthai
+    public_name: Baan Phadthai
+    aliases: []
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_kopitiam_lah
+    public_name: Kopitiam Lah
+    aliases: []
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_lucky_chan
+    public_name: Lucky Chan – Dim Sum and Sushi Parlour
+    aliases: []
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_chowman
+    public_name: Chowman
+    aliases:
+      - Chowman, Indiranagar
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_youmee
+    public_name: YouMee
+    aliases:
+      - YouMee, Indiranagar
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_yuki
+    public_name: Yuki
+    aliases:
+      - Yuki, Indiranagar
+    category: Restaurant/bar
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_phurr
+    public_name: Phurr
+    aliases:
+      - Phurr, Indiranagar
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_punjab_grill
+    public_name: Punjab Grill
+    aliases:
+      - Punjab Grill, Indiranagar
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_barbeque_nation
+    public_name: Barbeque Nation
+    aliases:
+      - Barbeque Nation, Indiranagar
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_toscano
+    public_name: Toscano
+    aliases:
+      - Toscano, Indiranagar
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_pasta_street
+    public_name: Pasta Street
+    aliases:
+      - Pasta Street, Indiranagar
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_hotel_empire
+    public_name: Hotel Empire
+    aliases:
+      - Hotel Empire, Indiranagar
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_nandhini_deluxe
+    public_name: Nandhini Deluxe
+    aliases:
+      - Nandhini Deluxe, Indiranagar
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_dindigul_thalappakatti
+    public_name: Dindigul Thalappakatti
+    aliases:
+      - Dindigul Thalappakatti, Indiranagar
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_sharief_bhai
+    public_name: Sharief Bhai
+    aliases:
+      - Sharief Bhai, Indiranagar
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_california_burrito
+    public_name: California Burrito
+    aliases:
+      - California Burrito, Indiranagar
+    category: Quick-service restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_truffles
+    public_name: Truffles
+    aliases:
+      - Truffles, Indiranagar
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Provisional current; verify exact location
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_rameshwaram_cafe
+    public_name: The Rameshwaram Cafe
+    aliases:
+      - The Rameshwaram Cafe, Indiranagar
+      - Rameshwaram Cafe
+    category: Restaurant/café
+    subcategory: null
+    required_treatment: H-EXT/H-INT; crowd/standing-table character
+    exterior_tier: H
+    interior_tier: H
+    scope_status: pending_polygon_review
+    production_priority: 1
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_sri_udupi_park
+    public_name: Sri Udupi Park
+    aliases:
+      - Sri Udupi Park, 100 Feet Road
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_paakashala
+    public_name: Paakashala
+    aliases:
+      - Paakashala, Binnamangala/BDA Complex context
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; verify scope and exact building
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_idc_kitchen
+    public_name: IDC Kitchen
+    aliases:
+      - IDC Kitchen, Indiranagar
+    category: Restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Provisional current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_araku_coffee
+    public_name: ARAKU Coffee
+    aliases:
+      - ARAKU Coffee flagship
+      - Araku Coffee
+    category: Café/roastery/academy
+    subcategory: null
+    required_treatment: H-EXT/H-INT; two-level flagship character
+    exterior_tier: H
+    interior_tier: H
+    scope_status: pending_polygon_review
+    production_priority: 1
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Official location current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_blue_tokai_domlur
+    public_name: Blue Tokai Coffee Roasters
+    aliases:
+      - Blue Tokai Coffee Roasters, Defence Colony/Domlur
+    category: Café
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Official location current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_third_wave_12th_main
+    public_name: Third Wave Coffee
+    aliases:
+      - Third Wave Coffee, 12th Main
+    category: Café
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_paper_and_pie
+    public_name: Paper & Pie
+    aliases: []
+    category: Café/workspace
+    subcategory: null
+    required_treatment: H-EXT/H-INT; outdoor/meeting-room character
+    exterior_tier: H
+    interior_tier: H
+    scope_status: pending_polygon_review
+    production_priority: 1
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_glens_bakehouse
+    public_name: Glen’s Bakehouse
+    aliases:
+      - Glen’s Bakehouse, Indiranagar
+      - Glen's Bakehouse, Indiranagar
+      - Glen's Bakehouse
+    category: Bakery/café
+    subcategory: null
+    required_treatment: H-EXT/V-INT; outdoor character where current
+    exterior_tier: H
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 1
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_kind_roastery
+    public_name: The Kind Roastery & Brew Room
+    aliases: []
+    category: Café/roastery
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_true_brew
+    public_name: True Brew Cafe
+    aliases: []
+    category: Café
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_chelvies
+    public_name: Chelvies Coffee
+    aliases: []
+    category: Café
+    subcategory: null
+    required_treatment: V-EXT/V-INT; rooftop/outdoor areas if verified
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_lazy_suzy
+    public_name: Lazy Suzy
+    aliases: []
+    category: Café/restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_lavonne
+    public_name: Lavonne
+    aliases:
+      - Lavonne, Indiranagar
+    category: Bakery/café
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; verify exact location and scope
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_cafe_muziris
+    public_name: Cafe Muziris
+    aliases: []
+    category: Café/cultural venue
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_muru_muru
+    public_name: Mūru Mūru
+    aliases:
+      - Muru Muru
+    category: Café/restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_ainmane
+    public_name: Ainmane Cafe & Speciality Store
+    aliases: []
+    category: Café/store
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Provisional current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_humblebean
+    public_name: HumbleBean Coffee
+    aliases: []
+    category: Café
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Provisional current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_subko_mini
+    public_name: Subko Mini
+    aliases:
+      - Subko Mini, Indiranagar
+    category: Café/bakery
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Provisional current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_ants_cafe
+    public_name: The Ants Cafe/Store
+    aliases: []
+    category: Café/store
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Provisional current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_yogisthaan
+    public_name: Yogisthaan
+    aliases:
+      - Yogisthaan, Indiranagar
+    category: Café/wellness venue
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Provisional current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_magnolia_bakery
+    public_name: Magnolia Bakery
+    aliases:
+      - Magnolia Bakery, Indiranagar
+    category: Bakery/café
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_paris_panini
+    public_name: Paris Panini
+    aliases:
+      - Paris Panini, Indiranagar
+    category: Café/restaurant
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_starbucks_100ft
+    public_name: Starbucks
+    aliases:
+      - Starbucks, 100 Feet Road/Indiranagar
+    category: Café
+    subcategory: null
+    required_treatment: V-EXT/V-INT
+    exterior_tier: V
+    interior_tier: V
+    scope_status: pending_polygon_review
+    production_priority: 2
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Web-current; verify selected branch/building
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_nike_indiranagar
+    public_name: Nike Indiranagar
+    aliases: []
+    category: Retail
+    subcategory: null
+    required_treatment: R-PUB; exact storefront and public sales floor
+    exterior_tier: R
+    interior_tier: R
+    scope_status: pending_polygon_review
+    production_priority: 3
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Official location current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_levis_indiranagar
+    public_name: Levi’s
+    aliases:
+      - Levi’s, 100 Feet Road
+      - Levi's, 100 Feet Road
+      - Levi's
+    category: Retail
+    subcategory: null
+    required_treatment: R-PUB; exact storefront and public sales floor
+    exterior_tier: R
+    interior_tier: R
+    scope_status: pending_polygon_review
+    production_priority: 3
+    public_floors: null
+    operational_status: current_web_confirmed_field_pending
+    initial_status_note: Official location current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_superkicks
+    public_name: Superkicks
+    aliases:
+      - Superkicks, Indiranagar
+    category: Retail
+    subcategory: null
+    required_treatment: R-PUB
+    exterior_tier: R
+    interior_tier: R
+    scope_status: pending_polygon_review
+    production_priority: 3
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Provisional current; verify exact branch/building
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_wishing_chair
+    public_name: The Wishing Chair
+    aliases:
+      - The Wishing Chair, 100 Feet Road
+    category: Retail/home décor
+    subcategory: null
+    required_treatment: R-PUB
+    exterior_tier: R
+    interior_tier: R
+    scope_status: pending_polygon_review
+    production_priority: 3
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Provisional current; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_house_of_rare
+    public_name: House of Rare
+    aliases:
+      - House of Rare / Rare Rabbit flagship context
+    category: Retail
+    subcategory: null
+    required_treatment: R-PUB
+    exterior_tier: R
+    interior_tier: R
+    scope_status: pending_polygon_review
+    production_priority: 3
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Current discovery result; exact identity/building verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_superdry
+    public_name: Superdry
+    aliases:
+      - Superdry, 100 Feet Road
+    category: Retail
+    subcategory: null
+    required_treatment: R-PUB
+    exterior_tier: R
+    interior_tier: R
+    scope_status: pending_polygon_review
+    production_priority: 3
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Current outlet evidence; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_bda_complex_indiranagar
+    public_name: Indiranagar/Domlur BDA Complex commercial cluster
+    aliases:
+      - BDA Complex
+    category: Civic/commercial landmark
+    subcategory: null
+    required_treatment: L-PUB; model cluster, entrances, circulation and public-facing shops
+    exterior_tier: L
+    interior_tier: L
+    scope_status: pending_polygon_review
+    production_priority: 3
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Exact boundary and current occupants required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_domlur_flyover
+    public_name: Domlur Flyover
+    aliases: []
+    category: Transport landmark
+    subcategory: null
+    required_treatment: L-PUB/H-EXT; complete hero structure
+    exterior_tier: H
+    interior_tier: L
+    scope_status: pending_polygon_review
+    production_priority: 1
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Fixed landmark; survey/reference required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_indiranagar_metro
+    public_name: Indiranagar Metro Station
+    aliases:
+      - Indiranagar Metro Station and immediate CMH Road context
+      - Indiranagar Metro
+    category: Transit landmark
+    subcategory: null
+    required_treatment: L-PUB/H-EXT; public circulation only where permitted
+    exterior_tier: H
+    interior_tier: L
+    scope_status: pending_polygon_review
+    production_priority: 1
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Fixed landmark; access rules required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_sv_road_metro
+    public_name: Swami Vivekananda Road Metro Station
+    aliases: []
+    category: Transit landmark
+    subcategory: null
+    required_treatment: EDGE, L-PUB
+    exterior_tier: L
+    interior_tier: L
+    scope_status: edge
+    production_priority: 3
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Scope-edge review required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_domlur_bus_terminal
+    public_name: Dr B. R. Ambedkar Bus Terminal
+    aliases:
+      - Dr B. R. Ambedkar Bus Terminal, Domlur
+    category: Transit/civic landmark
+    subcategory: null
+    required_treatment: L-PUB
+    exterior_tier: L
+    interior_tier: L
+    scope_status: pending_polygon_review
+    production_priority: 3
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Current geometry and access verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_chokkanathaswamy_temple
+    public_name: Chokkanathaswamy Temple
+    aliases:
+      - Chokkanathaswamy Temple, Domlur
+    category: Heritage/religious landmark
+    subcategory: null
+    required_treatment: L-PUB; respectful exterior/public areas only with permission
+    exterior_tier: L
+    interior_tier: L
+    scope_status: pending_polygon_review
+    production_priority: 3
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Scope and access verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_sri_krishna_temple
+    public_name: Sri Krishna Temple
+    aliases:
+      - Sri Krishna Temple, Defence Colony
+    category: Religious/community landmark
+    subcategory: null
+    required_treatment: L-PUB; respectful exterior/public areas only with permission
+    exterior_tier: L
+    interior_tier: L
+    scope_status: pending_polygon_review
+    production_priority: 3
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_indiranagar_mini_forest
+    public_name: Indiranagar 2nd Stage 12th Cross Park / Mini Forest
+    aliases:
+      - Indiranagar Mini Forest
+    category: Park/public realm
+    subcategory: null
+    required_treatment: L-PUB; paths, trees, furniture and boundaries
+    exterior_tier: L
+    interior_tier: L
+    scope_status: pending_polygon_review
+    production_priority: 3
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: Name/boundary field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false
+  - location_id: loc_ambedkar_park_domlur
+    public_name: Dr B. R. Ambedkar Park
+    aliases:
+      - Dr B. R. Ambedkar Park, Domlur
+    category: Park/public realm
+    subcategory: null
+    required_treatment: L-PUB; paths, vegetation and public furniture
+    exterior_tier: L
+    interior_tier: L
+    scope_status: pending_polygon_review
+    production_priority: 3
+    public_floors: null
+    operational_status: unverified
+    initial_status_note: BBMP-listed; field verification required
+    last_web_check: null
+    last_field_verification: null
+    reference_completeness: none
+    asset_status: not_started
+    public_release_status: not_released
+    sources: []
+    access_notes: null
+    mission_tags: []
+    mission_anchors_enabled: false

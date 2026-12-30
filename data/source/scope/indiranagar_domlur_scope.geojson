@@ -1,0 +1,123 @@
+{
+  "type": "FeatureCollection",
+  "name": "indiranagar_domlur_scope",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "scope",
+      "properties": {
+        "status": "draft_pending_review",
+        "note": "Draft = OSM extraction bbox; needs product-owner review per spec 4.2"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.626, 12.952], [77.652, 12.952], [77.652, 12.987], [77.626, 12.987], [77.626, 12.952]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "domlur_flyover",
+      "properties": {
+        "zone_id": "domlur_flyover",
+        "status": "draft_pending_review",
+        "note": "APPROXIMATE DRAFT from OSM anchor: flyover around lat 12.9600-12.9625, lon 77.6355-77.6400"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.6355, 12.9600], [77.6400, 12.9600], [77.6400, 12.9625], [77.6355, 12.9625], [77.6355, 12.9600]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hundred_feet_road_south",
+      "properties": {
+        "zone_id": "hundred_feet_road_south",
+        "status": "draft_pending_review",
+        "note": "APPROXIMATE DRAFT: 100 Feet Road south part, split of lat 12.959-12.9800 into thirds (our split, not OSM); lon 77.6400-77.6420 covers centre line ~77.6405-77.6415"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.6400, 12.9590], [77.6420, 12.9590], [77.6420, 12.9660], [77.6400, 12.9660], [77.6400, 12.9590]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hundred_feet_road_central",
+      "properties": {
+        "zone_id": "hundred_feet_road_central",
+        "status": "draft_pending_review",
+        "note": "APPROXIMATE DRAFT: 100 Feet Road central part (our split); lon 77.6400-77.6420"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.6400, 12.9660], [77.6420, 12.9660], [77.6420, 12.9730], [77.6400, 12.9730], [77.6400, 12.9660]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hundred_feet_road_north",
+      "properties": {
+        "zone_id": "hundred_feet_road_north",
+        "status": "draft_pending_review",
+        "note": "APPROXIMATE DRAFT: 100 Feet Road north part up to near CMH Road (our split); lon 77.6400-77.6420"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.6400, 12.9730], [77.6420, 12.9730], [77.6420, 12.9800], [77.6400, 12.9800], [77.6400, 12.9730]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "cmh_metro_context",
+      "properties": {
+        "zone_id": "cmh_metro_context",
+        "status": "draft_pending_review",
+        "note": "APPROXIMATE DRAFT: box around Indiranagar Metro anchor on CMH Road (lat 12.9784, lon 77.6408); size is our choice"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.6385, 12.9765], [77.6430, 12.9765], [77.6430, 12.9805], [77.6385, 12.9805], [77.6385, 12.9765]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "eighty_feet_road_south",
+      "properties": {
+        "zone_id": "eighty_feet_road_south",
+        "status": "draft_pending_review",
+        "note": "NO GEOMETRY YET: no OSM anchor for 80 Feet Road was supplied. Geometry null until drawn from OSM extraction."
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "id": "eighty_feet_road_central",
+      "properties": {
+        "zone_id": "eighty_feet_road_central",
+        "status": "draft_pending_review",
+        "note": "NO GEOMETRY YET: no OSM anchor for 80 Feet Road was supplied. Geometry null until drawn from OSM extraction."
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "id": "eighty_feet_road_north",
+      "properties": {
+        "zone_id": "eighty_feet_road_north",
+        "status": "draft_pending_review",
+        "note": "NO GEOMETRY YET: no OSM anchor for 80 Feet Road was supplied. Geometry null until drawn from OSM extraction."
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "id": "airport_road_approach",
+      "properties": {
+        "zone_id": "airport_road_approach",
+        "status": "draft_pending_review",
+        "note": "NO GEOMETRY YET: no anchor supplied for the Old Airport Road connection around Domlur. Geometry null until drawn."
+      },
+      "geometry": null
+    }
+  ]
+}
