@@ -45,8 +45,8 @@ export function App() {
 
       {(!started || !ui.loading.done) && (
         <div className="loading">
-          <h1>INDIRANAGAR <span>·</span> DOMLUR</h1>
-          <p className="sub">Walk, drive and explore Bengaluru</p>
+          <h1>BANGALORE <span>·</span> OPEN WORLD</h1>
+          <p className="sub">Indiranagar and Domlur, with more of Bengaluru on the way</p>
           {error ? <p className="err">{error}</p> : (
             <div className="bar"><div style={{ width: `${ui.loading.progress * 100}%` }} /></div>
           )}

@@ -1,14 +1,18 @@
-# Indiranagar Open World
+# Bangalore Open World
 
-A browser-based, open-world sandbox of **Indiranagar and Domlur, Bengaluru**, built from OpenStreetMap data with Three.js.
+A browser-based, open-world sandbox of **Bangalore (Bengaluru)**, built from OpenStreetMap data with Three.js.
+
+> **Right now it covers Indiranagar and Domlur.** More areas of Bangalore will be added over time, and you can help
+> add them (see [Adding a new area](#adding-a-new-area)).
+
 Walk 12th Main, jump into an auto, ride a Pulsar down 100 Feet Road, get stuck behind a bus under the Domlur flyover,
 step into a café, and watch the street lamps come on at night.
 
 This repository is the **base framework**: the map, the people, the traffic, the vehicles and the systems that run them.
 There is no story or mission content. It is meant as a starting point for anyone who wants to build a game, a
-simulation or a visualisation on top of a real Indian neighbourhood.
+simulation or a visualisation on top of a real Indian city.
 
-![Indiranagar seen from above, built from OpenStreetMap data](docs/media/hero.jpg)
+![Indiranagar, Bangalore, seen from above, built from OpenStreetMap data](docs/media/hero.jpg)
 
 | | |
 |---|---|
@@ -120,8 +124,19 @@ Coordinates are metres in a local frame: +X east, +Y up, +Z south (see `docs/adr
 npm run osm:import
 ```
 
-This reads the OpenStreetMap snapshot in `data/source/osm/` and writes `data/generated/world/`. Point it at a new
-Overpass export (and change the anchor and scope polygon) to build a different neighbourhood.
+This reads the OpenStreetMap snapshot in `data/source/osm/` and writes `data/generated/world/`.
+
+### Adding a new area
+
+The goal is to cover more of Bangalore: Koramangala, HSR Layout, Jayanagar, MG Road, Whitefield and beyond. The world
+is generated from OpenStreetMap, so a new area starts as data:
+
+1. Draw the area's boundary as a polygon (GeoJSON) next to `data/source/scope/`.
+2. Export OpenStreetMap data for it with Overpass into `data/source/osm/`.
+3. Run the importer and walk around: fix whatever looks wrong, in the importer or upstream in OpenStreetMap.
+4. Open a pull request. Screenshots of the new area are very welcome.
+
+Open an issue first if you want to claim an area, so two people do not build the same one.
 
 ### Building on top of it
 
@@ -143,7 +158,7 @@ CI runs these on every push and pull request.
 ## Contributing
 
 Contributions are welcome: bug fixes, performance, better buildings and shopfronts, more vehicles, new interiors
-templates, map corrections, and tools to import other areas. See [CONTRIBUTING.md](CONTRIBUTING.md).
+templates, map corrections, and new areas of Bangalore. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Accuracy
 
