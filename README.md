@@ -8,6 +8,8 @@ A browser-based, open-world sandbox of **Bangalore (Bengaluru)**, built from Ope
 Walk 12th Main, jump into an auto, ride a Pulsar down 100 Feet Road, get stuck behind a bus under the Domlur flyover,
 step into a café, and watch the street lamps come on at night.
 
+How it works, in detail: [Bangalore Open World: I rebuilt Indiranagar in the browser, and open-sourced it](https://medium.com/@surajbahuguna1/bangalore-open-world-i-rebuilt-indiranagar-in-the-browser-and-open-sourced-it-fd9d7302ef84) (Medium).
+
 This repository is the **base framework**: the map, the people, the traffic, the vehicles and the systems that run them.
 There is no story or mission content. It is meant as a starting point for anyone who wants to build a game, a
 simulation or a visualisation on top of a real Indian city.
